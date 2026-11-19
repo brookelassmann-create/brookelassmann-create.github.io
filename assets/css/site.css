@@ -724,3 +724,23 @@ h1 em, h2 em, h3 em, .statement em { color: var(--oxblood); }
   .steps-line span { transform: none; }
 }
 .metric .num { white-space: nowrap; }
+
+/* Stat visuals: digits-as-bars and booking dots */
+.viz { margin: 18px 0 4px; height: 44px; display: flex; align-items: flex-end; gap: 8px; }
+.viz-dots { align-items: center; gap: 10px; }
+.viz-dots i { width: 26px; height: 26px; border-radius: 50%; border: 1.5px solid var(--oxblood); background: transparent; transition: background .45s var(--ease), transform .45s var(--ease); transform: scale(.6); }
+.stat.is-in .viz-dots i { transform: scale(1); }
+.stat.is-in .viz-dots i:not(.off) { background: var(--oxblood); }
+.viz-dots i.off { border-style: dashed; opacity: .6; }
+.viz-bars i, .viz-shops i { width: 14px; height: var(--h); background: var(--oxblood); transform: scaleY(0); transform-origin: bottom; transition: transform .7s var(--ease); }
+.stat.is-in .viz-bars i, .stat.is-in .viz-shops i { transform: scaleY(1); }
+.viz-shops { gap: 22px; }
+.viz-shops > div { display: flex; align-items: flex-end; gap: 5px; height: 100%; position: relative; }
+.viz-shops > div:last-child i { background: var(--rose); }
+.viz-shops span { position: absolute; left: 0; bottom: -18px; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+.stat:has(.viz-shops) .label { margin-top: 30px; }
+.viz i:nth-child(1) { transition-delay: .15s; } .viz i:nth-child(2) { transition-delay: .3s; } .viz i:nth-child(3) { transition-delay: .45s; }
+.viz i:nth-child(4) { transition-delay: .6s; } .viz i:nth-child(5) { transition-delay: .75s; } .viz i:nth-child(6) { transition-delay: .9s; }
+.viz-shops > div:last-child i:nth-child(1) { transition-delay: .5s; } .viz-shops > div:last-child i:nth-child(2) { transition-delay: .65s; }
+.viz-shops > div:last-child i:nth-child(3) { transition-delay: .8s; } .viz-shops > div:last-child i:nth-child(4) { transition-delay: .95s; } .viz-shops > div:last-child i:nth-child(5) { transition-delay: 1.1s; }
+@media (prefers-reduced-motion: reduce) { .viz i { transform: none !important; } .viz-dots i:not(.off) { background: var(--oxblood); } }
