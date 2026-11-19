@@ -2,7 +2,7 @@
 layout: default
 ---
 {%- assign s = site.data.services | where: "slug", page.service | first -%}
-<section class="on-dark page-hero">
+<section class="page-hero">
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">Home</a><span aria-hidden="true">/</span><a href="{{ '/services/' | relative_url }}">Services</a><span aria-hidden="true">/</span><span>{{ s.short_name }}</span></nav>
     <p class="eyebrow">{% if s.category == 'strategy' %}Strategy &amp; Consulting{% else %}Implementation &amp; Digital Solutions{% endif %}</p>

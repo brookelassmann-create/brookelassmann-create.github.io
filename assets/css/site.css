@@ -5,22 +5,26 @@
    ========================================================== */
 
 :root {
-  --forest: #173D2F;
-  --forest-deep: #12342A;
-  --forest-line: #2F5A49;
-  --ivory: #F4EEE6;
-  --linen: #EBDDCF;
-  --oxblood: #6B1F2A;
-  --oxblood-dark: #521722;
-  --champagne: #D8C6A0;
-  --charcoal: #262423;
-  --ink: #2E2B29;
-  --muted: #5A524D;
-  --line: #D9C7B5;
-  --on-dark-muted: #CBD5CD;
+  /* "Oxblood Salon": ivory and linen grounds, oxblood maroon, clay rose, deep emerald secondary. */
+  --forest: #5A0E17;        /* dark band ground (maroon) */
+  --forest-deep: #4A0B13;
+  --forest-line: #7A2A33;
+  --ivory: #F8F4EB;
+  --linen: #E5D7C8;
+  --oxblood: #5A0E17;       /* primary accent on light grounds */
+  --oxblood-dark: #43090F;
+  --champagne: #E2B4AA;     /* clay rose, lightened for dark grounds */
+  --rose: #C78F84;          /* clay rose */
+  --emerald: #0F2B23;       /* deep emerald secondary */
+  --emerald-line: #22443A;
+  --charcoal: #2A2120;
+  --ink: #2E2422;
+  --muted: #5E504C;
+  --line: #DCCBBB;
+  --on-dark-muted: #EADAD3;
 
   --serif: "Playfair Display", Georgia, "Times New Roman", serif;
-  --sans: "Work Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
 
   --gutter: clamp(20px, 5vw, 64px);
   --max: 1320px;
@@ -506,3 +510,73 @@ a.work-item:hover h3 { color: var(--oxblood); font-style: italic; }
 .on-dark .btn-light, .site-header .btn-nav { color: var(--forest); }
 .on-dark .btn-primary { color: var(--ivory); }
 fieldset.field { border: 0; padding: 0; margin: 0; min-width: 0; }
+
+
+/* ── Oxblood Salon overrides ─────────────────────────────── */
+/* Light header, light heroes */
+.site-header { background: var(--ivory); color: var(--ink); border-bottom: 1px solid var(--line); }
+.site-header .wordmark { color: var(--oxblood); }
+.site-header .wordmark .amp { color: var(--oxblood); }
+.site-header .btn-nav, .site-header.is-light .btn-nav { background: var(--oxblood); color: var(--ivory); white-space: nowrap; }
+.site-header .btn-nav:hover { background: var(--oxblood-dark); color: var(--ivory); }
+.site-header :focus-visible { outline-color: var(--oxblood); }
+.mobile-nav a { border-color: var(--line); }
+.nav-group { gap: clamp(18px, 2.2vw, 30px); }
+@media (max-width: 1120px) {
+  .header-inner { grid-template-columns: 1fr auto; }
+  .nav-group { display: none; }
+  .menu-toggle { display: inline-flex; align-items: center; }
+  .mobile-nav { display: block; max-height: 0; overflow: hidden; transition: max-height .4s var(--ease); }
+  .mobile-nav.open { max-height: 640px; }
+  .mobile-nav ul { list-style: none; margin: 0; padding: 0 var(--gutter) 28px; display: grid; gap: 4px; }
+  .mobile-nav a { display: block; padding: 12px 0; font-family: var(--serif); font-size: 28px; text-decoration: none; color: inherit; border-bottom: 1px solid var(--line); }
+  .mobile-nav .btn { margin-top: 18px; font-family: var(--sans); font-size: 15px; border: 0; color: var(--ivory); }
+}
+
+.hero { border-top: 0; background: var(--ivory); color: var(--ink); }
+.hero h1 { color: var(--oxblood); }
+.hero h1 .accent { color: var(--oxblood); }
+.hero-main { border-right-color: var(--line); }
+.hero-kicker { color: var(--ink); }
+.hero-foot p { color: var(--muted); }
+.hero .link-arrow { color: var(--ink); }
+.hero-index { background: var(--linen); color: var(--ink); }
+.hero-index .eyebrow { color: var(--oxblood); }
+.hero-index a { color: var(--ink); border-bottom-color: #CDB9A6; }
+.hero-index a::before { color: var(--oxblood); }
+.hero-index a:hover { color: var(--oxblood); }
+.badge-spin { color: var(--oxblood); }
+
+.page-hero { border-top: 0; background: var(--linen); color: var(--ink); }
+.page-hero h1 { color: var(--oxblood); }
+.page-hero h1 em { color: var(--oxblood); }
+.page-hero .lede { color: var(--muted); }
+.page-hero .eyebrow { color: var(--oxblood); }
+.page-hero .link-arrow { color: var(--ink); }
+.page-hero .post-meta { color: var(--muted); }
+.crumbs, .crumbs a { color: var(--muted); }
+.crumbs a:hover { color: var(--oxblood); }
+
+/* Rose accents on dark maroon bands */
+.on-dark .eyebrow { color: var(--champagne); }
+.feature h2 em, .cta-band h2 em { color: var(--champagne); }
+
+/* Deep emerald secondary bands */
+.on-emerald { background: var(--emerald); color: var(--ivory); }
+.on-emerald a { color: var(--ivory); }
+.on-emerald .eyebrow, .on-emerald .step .n, .site-footer.on-emerald h2 { color: var(--champagne); }
+.on-emerald .step + .step { border-left-color: var(--emerald-line); }
+.on-emerald .section-head p, .on-emerald .step p { color: #D3DDD8; }
+.site-footer.on-emerald { border-top: 0; }
+.site-footer.on-emerald .footer-base { border-top-color: var(--emerald-line); color: #C9D4CE; }
+.site-footer.on-emerald .tag, .site-footer.on-emerald p { color: #D3DDD8 !important; }
+.site-footer .wordmark .amp, .site-footer.on-dark .wordmark .amp { color: var(--champagne); }
+@media (max-width: 560px) { .on-emerald .step + .step { border-top-color: var(--emerald-line); } }
+
+/* Clay rose details on light grounds */
+.marquee-track span::after { color: var(--rose); }
+.symptoms li::before { color: var(--rose); }
+.stat .num small, .pkg .step-no { color: var(--oxblood); }
+.timeline li::before { background: var(--champagne); }
+.callout { border-left-color: var(--rose); }
+.portrait { background: var(--oxblood); }

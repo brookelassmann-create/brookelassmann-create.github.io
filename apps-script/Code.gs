@@ -6,7 +6,7 @@
 const NOTIFY_EMAIL = ''; // leave empty to email the Google account that owns this script
 const SHEET_NAME = 'Inquiries';
 const FIELDS = ['name', 'email', 'phone', 'business', 'industry', 'website', 'services',
-  'challenges', 'goals', 'budget', 'timeline', 'additional', 'referral_source', 'submitted_from'];
+  'budget', 'timeline', 'additional', 'referral_source', 'submitted_from'];
 
 function doPost(e) {
   const p = (e && e.parameter) || {};
