@@ -8,7 +8,7 @@ permalink: /llms.txt
 
 ## About the founder
 - {{ site.founder.name }} holds a bachelor's degree in psychology with a minor in neuroscience and an MBA.
-- 5 years of digital marketing agency experience (B2B and B2C), plus freelance marketing in pest control, rail and industrial B2B, and event rentals.
+- Digital marketing agency experience (B2B and B2C), current in-house marketing role at a software company, plus freelance marketing in pest control, rail and industrial B2B, and event rentals.
 - Founded White Castle Events (Houston event and party rentals) in 2023 and grew it into a six-figure business in two years.
 - Built two Etsy shops, each generating five figures in annual revenue.
 

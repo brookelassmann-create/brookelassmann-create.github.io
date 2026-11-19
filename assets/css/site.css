@@ -597,3 +597,21 @@ h1 em, h2 em, h3 em, .statement em { color: var(--oxblood); }
 .story-block .eyebrow { margin: 4px 0 0; }
 .story-block p { margin: 0; }
 @media (max-width: 600px) { .story-block { grid-template-columns: 1fr; } }
+
+/* Dusty rose band with deep wine type (case study) */
+.on-rose { --wine: #3F0A12; background: var(--rose); color: var(--wine); }
+.on-rose h2, .on-rose h3, .on-rose .timeline strong { color: var(--wine); }
+.on-rose h2 em, .on-rose .eyebrow { color: var(--wine); }
+.on-rose h2 em { font-style: italic; }
+.on-rose p, .on-rose .timeline span, .on-rose .metric .lbl { color: #4E1A20; }
+.on-rose .metric .num { color: var(--wine); }
+.on-rose .metrics { border-color: rgba(63,10,18,.28); }
+.on-rose .metric + .metric { border-left-color: rgba(63,10,18,.28); }
+.on-rose .timeline { border-left-color: rgba(63,10,18,.35); }
+.on-rose .timeline li::before { background: var(--wine); }
+.on-rose .hl { color: var(--wine); background: linear-gradient(transparent 62%, rgba(248,244,235,.55) 62%); }
+.on-rose .btn-primary { background: var(--wine); color: var(--ivory); }
+.on-rose .btn-primary:hover { background: #2A060B; color: var(--ivory); }
+.on-rose a:not(.btn) { color: var(--wine); }
+@media (max-width: 700px) { .on-rose .metric + .metric { border-top-color: rgba(63,10,18,.28); } }
+.feature h2 { margin-bottom: 24px; line-height: 1.02; }
