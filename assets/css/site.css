@@ -14,7 +14,7 @@
   --oxblood: #5A0E17;       /* primary accent on light grounds */
   --oxblood-dark: #43090F;
   --champagne: #EBC3C3;     /* blush, lightened for dark grounds */
-  --rose: #DCA1A1;          /* dusty pink */
+  --rose: #DCAFAF;          /* dusty pink */
   --emerald: #0F2B23;       /* deep emerald secondary */
   --emerald-line: #22443A;
   --charcoal: #2A2120;
@@ -584,7 +584,7 @@ fieldset.field { border: 0; padding: 0; margin: 0; min-width: 0; }
 /* Colored heading accents + scannable text */
 h1 em, h2 em, h3 em, .statement em { color: var(--oxblood); }
 .on-dark h1 em, .on-dark h2 em, .on-dark h3 em, .on-emerald h2 em, .on-emerald h3 em { color: var(--champagne); }
-.hl { color: var(--oxblood); font-weight: 600; background: linear-gradient(transparent 62%, rgba(220,161,161,.35) 62%); padding: 0 2px; }
+.hl { color: var(--oxblood); font-weight: 600; background: linear-gradient(transparent 62%, rgba(220,175,175,.35) 62%); padding: 0 2px; }
 .on-dark .hl { color: var(--ivory); background: linear-gradient(transparent 62%, rgba(235,195,195,.35) 62%); }
 .lead-sm { font-family: var(--serif); font-size: clamp(22px, 2vw, 27px); line-height: 1.35; color: var(--ink); margin-bottom: 18px; }
 .ticks { list-style: none; margin: 0 0 22px; padding: 0; display: grid; gap: 10px; }
@@ -687,3 +687,40 @@ h1 em, h2 em, h3 em, .statement em { color: var(--oxblood); }
 .manifesto-grid h3 { font-size: clamp(22px, 2vw, 27px); }
 .manifesto-grid p { grid-column: 2; font-size: 15.5px; }
 @media (max-width: 860px) { .manifesto-grid { grid-template-columns: 1fr; } }
+
+/* ── More motion ─────────────────────────────────────────── */
+.marquee:hover .marquee-track, .ticker:hover .ticker-track { animation-play-state: paused; }
+
+/* Industries ticker (moves right) */
+.ticker { overflow: hidden; margin-top: 44px; border-block: 1px solid var(--line); padding: 14px 0; white-space: nowrap; mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.ticker-track { display: inline-flex; gap: 14px; animation: marquee-rev 55s linear infinite; }
+.ticker-track span { border: 1px solid var(--line); border-radius: 999px; padding: 8px 18px; font-size: 14px; background: #FBF8F2; color: var(--ink); }
+.ticker-track span:nth-child(3n) { background: var(--rose); border-color: var(--rose); color: #3F0A12; }
+@keyframes marquee-rev { from { transform: translateX(-50%); } to { transform: translateX(0); } }
+
+/* Big outlined ribbon before the closing CTA */
+.ribbon { background: var(--rose); overflow: hidden; padding: clamp(18px, 2.4vw, 30px) 0; white-space: nowrap; }
+.ribbon-track { display: inline-flex; align-items: center; gap: clamp(28px, 4vw, 56px); animation: marquee-rev 34s linear infinite; font-family: var(--serif); font-size: clamp(44px, 7vw, 104px); line-height: 1; color: #3F0A12; }
+.ribbon-track span { display: inline-flex; align-items: center; gap: clamp(28px, 4vw, 56px); }
+.ribbon-track span::after { content: "✦"; font-size: .32em; color: #3F0A12; }
+.ribbon-track .o { color: transparent; -webkit-text-stroke: 1.5px #3F0A12; font-style: italic; }
+
+/* Rotating word */
+.rotator { display: inline-block; position: relative; }
+.rotator span { display: inline-block; transition: transform .45s var(--ease), opacity .45s var(--ease); }
+.rotator.out span { transform: translateY(-40%); opacity: 0; }
+.rotator.in span { transform: translateY(40%); opacity: 0; transition: none; }
+
+/* Approach progress line */
+.steps-line { height: 1px; background: var(--emerald-line); margin-bottom: 40px; position: relative; }
+.steps-line span { position: absolute; left: 0; top: -1px; height: 3px; width: 100%; background: var(--champagne); transform: scaleX(0); transform-origin: left; transition: transform 2.2s var(--ease); }
+.steps-line.is-in span { transform: scaleX(1); }
+.js .on-emerald .step { opacity: .25; transition: opacity .6s var(--ease); }
+.js .on-emerald .step.is-lit { opacity: 1; }
+@media (max-width: 560px) { .steps-line { display: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .js .on-emerald .step { opacity: 1; }
+  .steps-line span { transform: none; }
+}
+.metric .num { white-space: nowrap; }

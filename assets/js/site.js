@@ -118,3 +118,53 @@
   });
   group('strategy');
 })();
+
+// Count-up numbers, rotating word, approach progress
+(function () {
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var onView = function (els, fn, opts) {
+    if (!('IntersectionObserver' in window)) { els.forEach(fn); return; }
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { fn(e.target); io.unobserve(e.target); } });
+    }, opts || { threshold: 0.4 });
+    els.forEach(function (el) { io.observe(el); });
+  };
+
+  if (!reduce) {
+    onView(document.querySelectorAll('[data-count]'), function (el) {
+      var to = parseInt(el.getAttribute('data-count'), 10), suf = el.getAttribute('data-suffix') || '';
+      var t0 = null, dur = 1600;
+      var step = function (t) {
+        if (!t0) t0 = t;
+        var p = Math.min((t - t0) / dur, 1), eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = Math.round(to * eased) + suf;
+        if (p < 1) requestAnimationFrame(step);
+      };
+      el.textContent = '0' + suf;
+      requestAnimationFrame(step);
+    });
+  }
+
+  document.querySelectorAll('.rotator').forEach(function (r) {
+    if (reduce) return;
+    var words = r.getAttribute('data-words').split('|'), i = 0, span = r.querySelector('span');
+    setInterval(function () {
+      r.classList.add('out');
+      setTimeout(function () {
+        i = (i + 1) % words.length;
+        span.textContent = words[i];
+        r.classList.remove('out'); r.classList.add('in');
+        requestAnimationFrame(function () { requestAnimationFrame(function () { r.classList.remove('in'); }); });
+      }, 450);
+    }, 2600);
+  });
+
+  var line = document.querySelector('.steps-line');
+  if (line) {
+    var steps = document.querySelectorAll('.on-emerald .step');
+    onView([line], function () {
+      line.classList.add('is-in');
+      steps.forEach(function (s, i) { setTimeout(function () { s.classList.add('is-lit'); }, reduce ? 0 : 250 + i * 500); });
+    }, { threshold: 1 });
+  }
+})();
