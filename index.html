@@ -67,28 +67,35 @@ description: "Brooke Lassmann helps small business owners build stronger brands,
   <div class="wrap">
     <div class="section-head">
       <h2 id="services-title">Think it through. <em>Then build it.</em></h2>
-      <p>Two ways to work together, one standard. Start with strategy, jump straight to implementation, or let me handle both.</p>
+      <p>Two ways to work together, one standard. Pick a side, then tap a service to see what it solves.</p>
     </div>
-    <div class="ledger">
-      <div class="ledger-col">
-        <p class="eyebrow">01 · The thinking</p>
-        <h3>Strategy &amp; <em>Consulting</em></h3>
-        <p>For when you need clarity before you spend another dollar: what to fix, what to stop and where the real growth is.</p>
-        <ul class="ledger-list">
-          {%- for s in strategy %}
-          <li><a href="{{ '/services/' | append: s.slug | append: '/' | relative_url }}"><span class="name">{{ s.name }}</span><span class="arrow" aria-hidden="true">→</span><span class="desc">{{ s.index_line }}</span></a></li>
-          {%- endfor %}
-        </ul>
+    <div class="switch" data-switch>
+      <div class="switch-tabs" role="tablist" aria-label="Service categories">
+        <button class="switch-tab" role="tab" aria-selected="true" data-group="strategy" type="button"><span class="k">01 · The thinking</span><span class="t">Strategy &amp; <em>Consulting</em></span></button>
+        <button class="switch-tab" role="tab" aria-selected="false" data-group="implementation" type="button"><span class="k">02 · The doing</span><span class="t">Implementation &amp; <em>Digital</em></span></button>
       </div>
-      <div class="ledger-col">
-        <p class="eyebrow">02 · The doing</p>
-        <h3>Implementation &amp; <em>Digital Solutions</em></h3>
-        <p>For when you know what you need and want it built right: campaigns, systems, websites and automations that run.</p>
-        <ul class="ledger-list">
-          {%- for s in impl %}
-          <li><a href="{{ '/services/' | append: s.slug | append: '/' | relative_url }}"><span class="name">{{ s.short_name }}</span><span class="arrow" aria-hidden="true">→</span><span class="desc">{{ s.index_line }}</span></a></li>
+      <div class="switch-body">
+        <ol class="switch-list">
+          {%- for s in site.data.services %}
+          <li data-group="{{ s.category }}">
+            <button class="switch-item" type="button" data-target="svc-{{ s.slug }}" aria-controls="svc-{{ s.slug }}"><span class="nm">{{ s.short_name }}</span><span class="ar" aria-hidden="true">→</span></button>
+            <a class="switch-mlink" href="{{ '/services/' | append: s.slug | append: '/' | relative_url }}"><span class="nm">{{ s.short_name }}</span><span class="d">{{ s.index_line }}</span></a>
+          </li>
           {%- endfor %}
-        </ul>
+        </ol>
+        <div class="switch-panels">
+          {%- for s in site.data.services %}
+          <article class="switch-panel" id="svc-{{ s.slug }}" data-group="{{ s.category }}">
+            <p class="eyebrow">{% if s.category == 'strategy' %}Strategy &amp; Consulting{% else %}Implementation &amp; Digital Solutions{% endif %}</p>
+            <h3>{{ s.headline }}</h3>
+            <p>{{ s.index_line }}</p>
+            <ul>
+              {%- for d in s.deliverables limit: 4 %}<li>{{ d.title }}</li>{% endfor -%}
+            </ul>
+            <a class="btn btn-light" href="{{ '/services/' | append: s.slug | append: '/' | relative_url }}">Explore {{ s.short_name }}</a>
+          </article>
+          {%- endfor %}
+        </div>
       </div>
     </div>
   </div>
@@ -129,12 +136,6 @@ description: "Brooke Lassmann helps small business owners build stronger brands,
         <span class="label">Two five-figure Etsy shops</span>
         <p>Two e-commerce businesses, each generating five figures in annual revenue. Proof the playbook works for products, too.</p>
       </div>
-    </div>
-    <div class="lenses">
-      <div class="lens"><h3>Academic</h3><p>The research on how people think and decide.</p></div>
-      <div class="lens"><h3>Corporate</h3><p>Business frameworks, plus a current marketing role at a software company.</p></div>
-      <div class="lens"><h3>Agency</h3><p>Years of execution across industries and budgets.</p></div>
-      <div class="lens"><h3>Entrepreneurial</h3><p>My own money, my own risk, my own results.</p></div>
     </div>
     <p class="signoff fade-up">“I don't just advise business owners. <span>I am one.</span>”</p>
   </div>
@@ -191,23 +192,6 @@ description: "Brooke Lassmann helps small business owners build stronger brands,
       <span class="lbl">Also a fit:</span>
       <span class="pill">Startups</span><span class="pill">Small &amp; midsize businesses</span><span class="pill">Established businesses that need modernizing</span><span class="pill">Owners without a marketing department</span><span class="pill">Businesses with growing pains</span>
     </div>
-    <div class="instead fade-up">
-      <div class="old">
-        <h3>Instead of hiring…</h3>
-        <ul>
-          <li>A marketing manager</li>
-          <li>A brand strategist</li>
-          <li>An ads specialist</li>
-          <li>A web developer</li>
-          <li>An operations and systems person</li>
-        </ul>
-      </div>
-      <div>
-        <h3>…hire one partner who does all of it.</h3>
-        <p style="color:var(--on-dark-muted)">Senior-level strategy and hands-on execution, without the salaries, benefits or management overhead. Scale up when you're busy, scale back when you're not.</p>
-        <a class="link-arrow" href="{{ '/services/' | relative_url }}#packages">See how packages work <span aria-hidden="true">→</span></a>
-      </div>
-    </div>
   </div>
 </section>
 
@@ -232,7 +216,7 @@ description: "Brooke Lassmann helps small business owners build stronger brands,
       <h2 id="why-title">Why owners <em>work with me</em></h2>
       <p>No buzzwords and no templates, just the things I believe and the way I work because of them.</p>
     </div>
-    <ol class="manifesto">
+    <ol class="manifesto manifesto-grid">
       <li class="fade-up"><h3>I start with why people buy.</h3><p>Anyone can run an ad. My background in psychology and neuroscience means I start with what motivates your customers, then build marketing that speaks to it.</p></li>
       <li class="fade-up"><h3>I think like an owner, because I am one.</h3><p>Every dollar I recommend you spend, I ask whether I'd spend it in my own business. Your budget deserves that kind of care.</p></li>
       <li class="fade-up"><h3>I don't disappear after the plan.</h3><p>Strategy and execution live under one roof, so nothing gets lost in translation between the person who planned it and the person who builds it.</p></li>
@@ -244,20 +228,4 @@ description: "Brooke Lassmann helps small business owners build stronger brands,
   </div>
 </section>
 
-<section class="section bg-linen" aria-labelledby="faq-title">
-  <div class="wrap two-col">
-    <div>
-      <h2 id="faq-title">Good <em>questions</em></h2>
-      <p style="margin-top:20px"><a class="link-arrow" href="{{ '/faq/' | relative_url }}">See all FAQs <span aria-hidden="true">→</span></a></p>
-    </div>
-    <div class="faq">
-      {%- assign homefaq = site.data.faq | where: "home", true -%}
-      {%- for f in homefaq %}
-      <details>
-        <summary>{{ f.q }}</summary>
-        <div class="answer"><p>{{ f.a }}</p></div>
-      </details>
-      {%- endfor %}
-    </div>
-  </div>
-</section>
+
