@@ -1,0 +1,264 @@
+# ─────────────────────────────────────────────────────────────
+#  Services. Each entry powers a full service page at
+#  /services/<slug>/ plus the services overview and footer.
+#  Edit the words here; the page layout handles the rest.
+# ─────────────────────────────────────────────────────────────
+
+- slug: branding
+  category: strategy
+  name: "Branding & Brand Positioning"
+  short_name: "Branding"
+  seo_title: "Brand Strategy & Positioning Consultant in Houston | Lassmann & Co"
+  description: "Brand strategy and positioning for small businesses: who you're for, why you're different, and how to say it so the right customers choose you. Houston and nationwide."
+  headline: "Be the obvious choice, <em>not one of the options.</em>"
+  lede: "A brand isn't your logo. It's the reason someone picks you when three businesses offer the same thing. I help you find that reason, sharpen it, and make it show up everywhere a customer meets you."
+  index_line: "Positioning, messaging and identity that make the right customers pick you."
+  symptoms:
+    - "We compete on price because we can't explain why we're better."
+    - "Our website, Instagram and proposals all sound like different companies."
+    - "I know we're good. I just can't say it in one sentence."
+    - "We've outgrown the brand we made ourselves at the kitchen table."
+  why: "People decide fast and justify later. Psychology calls it the halo effect: a clear, confident first impression makes everything after it feel more trustworthy, including your price. A well-positioned brand doesn't just look nicer. It shortens the sales conversation, attracts better-fit clients and lets you charge what you're worth."
+  deliverables:
+    - title: "Positioning strategy"
+      text: "Who you serve, the problem you solve best, and the one idea you want to own in your customer's head."
+    - title: "Audience and buyer research"
+      text: "What your best customers actually care about, in their words, so your messaging sounds like it was written for them."
+    - title: "Messaging framework"
+      text: "Taglines, value propositions, an elevator pitch and key messages your whole team can use without a script."
+    - title: "Brand voice"
+      text: "How you sound, with clear do's and don'ts, so your emails, captions and website feel like one company."
+    - title: "Visual identity direction"
+      text: "Logo, color, type and imagery guidance that matches your positioning, not just current trends."
+    - title: "Brand guidelines"
+      text: "A practical, easy-to-use guide so everything you or a contractor makes stays on brand."
+  proof: "I built White Castle Events' brand myself, from name to website to contracts, That's where I learned how much a clear brand changes what customers are willing to pay."
+  best_for: "New businesses, rebrands, and owners who feel their business has outgrown how it looks and sounds."
+  faq:
+    - q: "What's the difference between branding and a logo?"
+      a: "A logo is one piece of your brand. Branding is the strategy behind it: who you're for, what makes you different, how you sound and what people should feel when they deal with you. I start with the strategy, then make sure the visuals express it."
+    - q: "Do you design logos?"
+      a: "Visual identity is part of the branding process, guided by the strategy we build together. If your project needs specialized work like custom illustration, I'll tell you up front and help you find the right person."
+  related: [strategy-consulting, websites, social-media]
+
+- slug: strategy-consulting
+  category: strategy
+  name: "Marketing & Growth Strategy"
+  short_name: "Growth Strategy"
+  seo_title: "Marketing Strategy & Business Growth Consultant in Houston | Lassmann & Co"
+  description: "Marketing audits, growth strategy, customer journey mapping, lead generation and process optimization from a consultant with an MBA, a psychology degree and her own six-figure business."
+  headline: "Stop doing <em>more</em> marketing. Do the <em>right</em> marketing."
+  lede: "Most businesses don't have a marketing problem. They have a focus problem. I look at your whole business, from how people find you to how they pay you, and build a plan that puts your time and money where it actually moves revenue."
+  index_line: "Audits, growth plans, customer journeys, lead generation and leaner operations."
+  symptoms:
+    - "We're posting, boosting and emailing, and I can't tell what's working."
+    - "Leads come in waves. I want something steadier."
+    - "Competitors with worse service are winning the work."
+    - "We're busy, but somehow not more profitable."
+  why: "Marketing, sales and operations are one system. If the ads work but the follow-up is slow, you lose the sale. If the sale closes but delivery is chaos, you lose the referral. I look at the whole chain, because that's where growth hides."
+  deliverables:
+    - title: "Marketing audit"
+      text: "An honest review of your channels, spend, website, reviews and messaging, with a clear list of what to keep, fix and stop."
+    - title: "Growth strategy"
+      text: "Priorities, goals and a 90-day roadmap tied to revenue, not vanity metrics."
+    - title: "Customer journey mapping"
+      text: "Every step from first impression to repeat customer, with the psychology of each decision point and where people drop off."
+    - title: "Lead generation and acquisition"
+      text: "The right mix of search, social, referrals and partnerships for your business and budget."
+    - title: "Competitive analysis"
+      text: "Where competitors are strong, where they're lazy, and the gap you can own."
+    - title: "Business process optimization"
+      text: "Streamlined handoffs, fewer manual steps and systems that let you grow without working twice as hard."
+  proof: "My MBA taught me the frameworks. Building White Castle Events from a Facebook Marketplace listing into a six-figure company taught me which ones actually matter."
+  best_for: "Owners who want a clear plan before spending more, and teams who need an outside perspective to break a plateau."
+  faq:
+    - q: "Can I hire you for strategy only and do the work myself?"
+      a: "Yes. Some clients want a plan and an expert to check in with, and they or their team handle the execution. Others want me to build it too. Both work."
+    - q: "What happens in a marketing audit?"
+      a: "I review your marketing channels, website, analytics, reviews, competitors and sales process, then walk you through what I found and a prioritized plan for what to do next."
+  related: [branding, google-ads, honeybook-crm]
+
+- slug: google-ads
+  category: implementation
+  name: "Digital Advertising: Google Ads & Meta Ads"
+  short_name: "Google & Meta Ads"
+  seo_title: "Google Ads & Meta Ads Management for Small Businesses | Lassmann & Co"
+  description: "Google Ads and Meta Ads campaign strategy, setup, conversion tracking and ongoing optimization for small businesses. Built by a consultant who grew her own business with Google Ads."
+  headline: "Ads that pay <em>for themselves.</em> That's the whole job."
+  lede: "Paid ads are the fastest way to get in front of people who are ready to buy, and the fastest way to burn money if they're set up wrong. I build campaigns around one question: is this bringing in more than it costs?"
+  index_line: "Google Ads and Meta Ads, from launch and tracking to ongoing optimization."
+  symptoms:
+    - "We tried Google Ads once. It spent the money and nothing happened."
+    - "I boost posts, but I couldn't tell you what I get back."
+    - "Our agency sends reports full of clicks and impressions. Where are the customers?"
+    - "I don't know if a lead came from an ad, a referral or Instagram."
+  why: "Someone searching \"bounce house rental near me\" on a Saturday morning is ready to book. Someone scrolling Instagram needs a reason to stop. Search and social reach people at different moments in the buying journey. Using each one for what it does best is the difference between paying for attention and paying for customers."
+  deliverables:
+    - title: "Google Ads"
+      text: "Search campaigns built on buyer-intent keywords, tight ad groups and landing pages that match what people searched for."
+    - title: "Meta Ads"
+      text: "Facebook and Instagram campaigns that build awareness, retarget warm visitors and turn attention into inquiries."
+    - title: "Campaign development"
+      text: "Offers, audiences, ad copy and creative direction based on what actually motivates your buyers."
+    - title: "Conversion tracking"
+      text: "Calls, forms and bookings tracked properly, so every decision is based on real results."
+    - title: "Management and optimization"
+      text: "Ongoing testing, bid and budget adjustments, negative keywords and plain-English reporting on cost per lead and return."
+    - title: "Account audits"
+      text: "Already running ads? I'll find the wasted spend and the missed opportunities."
+  proof: "Google Ads was the first real investment I made in White Castle Events once revenue was steady. It paid for itself quickly."
+  best_for: "Service businesses with a clear offer and the capacity to take on more customers."
+  faq:
+    - q: "How much should I spend on ads?"
+      a: "It depends on your market, your goals and what a customer is worth to you. I'll recommend a starting budget during your audit or strategy work, and we adjust it based on real results. Ad spend is paid directly to Google or Meta from your own account, so you always see exactly where it goes."
+    - q: "Who owns the ad accounts?"
+      a: "You do. Campaigns run in accounts in your business's name, and I'm added as a manager."
+  related: [websites, strategy-consulting, honeybook-crm]
+
+- slug: websites
+  category: implementation
+  name: "Website Design & Development"
+  short_name: "Websites & SEO"
+  seo_title: "Website Design, Landing Pages & SEO for Small Businesses | Lassmann & Co"
+  description: "Websites, redesigns and landing pages designed to turn visitors into inquiries, built with SEO and AI search visibility from day one."
+  headline: "Your website is your best salesperson. <em>Is it doing its job?</em>"
+  lede: "A beautiful website that doesn't bring in business is just an expensive brochure. I design sites around what your customers need to see, feel and believe before they reach out, and build them to be found."
+  index_line: "New sites, redesigns, landing pages, user experience and SEO."
+  symptoms:
+    - "People visit but don't reach out."
+    - "I'm embarrassed to send people to our website."
+    - "We don't show up on Google, even for our own services."
+    - "Updating the site requires an email and a three-week wait."
+  why: "Visitors decide in seconds whether you're credible. Then they look for three things: do you do what I need, can I trust you, and what do I do next? A site that answers all three clearly converts more of the traffic you already have, which makes every other marketing dollar work harder."
+  deliverables:
+    - title: "Website creation"
+      text: "Strategy, copy direction, design and build, on a platform you can actually maintain."
+    - title: "Website redesigns"
+      text: "Keep what works, fix what doesn't, and protect your existing search rankings in the move."
+    - title: "Landing pages"
+      text: "Focused pages for ads, offers and launches, built to convert one kind of visitor into one action."
+    - title: "User experience optimization"
+      text: "Clear navigation, faster pages, better mobile experience and calls to action that feel natural."
+    - title: "Search engine optimization"
+      text: "Keyword research, on-page SEO, local SEO, structured data and content that helps you rank."
+    - title: "AI search readiness"
+      text: "Content structured so tools like ChatGPT, Google AI Overviews and Perplexity can understand and recommend you."
+  proof: "I built the White Castle Events website myself, then optimized it for Google and for AI search. You're also looking at my work right now."
+  best_for: "Businesses launching, rebranding, or tired of a site that looks fine and does nothing."
+  faq:
+    - q: "Which website platform do you use?"
+      a: "Whatever fits your business and how you want to maintain it, from Wix and Squarespace to WordPress or a fully custom site. I'll recommend one based on your budget, your goals and how hands-on you want to be."
+    - q: "Will my website be optimized for search?"
+      a: "Yes. Every site I build includes technical SEO, page titles and descriptions, proper heading structure, image alt text, structured data, mobile optimization and fast load times."
+  related: [branding, google-ads, ai-automation]
+
+- slug: honeybook-crm
+  category: implementation
+  name: "HoneyBook & CRM Optimization"
+  short_name: "HoneyBook & CRM"
+  seo_title: "HoneyBook Setup, Automation & CRM Consultant | Lassmann & Co"
+  description: "Complete HoneyBook setup and optimization: inquiry forms, contracts, invoicing, automated workflows and a client experience that books more and chases less. From a consultant who runs her own business on HoneyBook."
+  headline: "Book more clients. <em>Chase fewer invoices.</em>"
+  lede: "HoneyBook can run your whole client process, from inquiry to contract to final payment, while you sleep. Most businesses use a fraction of it. I set it up the way it was meant to work, because I run my own business on it."
+  index_line: "Complete setup, inquiry forms, contracts, invoicing and automated workflows."
+  symptoms:
+    - "Leads slip through the cracks because I can't respond fast enough."
+    - "I'm still copying details from emails into contracts by hand."
+    - "Half my week is reminders: payments, forms, follow-ups."
+    - "We pay for HoneyBook and use it like an invoicing app."
+  why: "Speed wins bookings. The business that responds first, with a polished proposal and an easy way to say yes, usually gets the client. Automation gives you that speed without living in your inbox, and a smooth experience after the sale is what earns referrals and repeat business."
+  deliverables:
+    - title: "Complete HoneyBook setup"
+      text: "Your brand, services, packages, templates and pipeline configured around how you actually sell."
+    - title: "Lead capture and inquiry forms"
+      text: "Website forms that qualify leads and drop them straight into your pipeline with an instant, on-brand reply."
+    - title: "Contracts and invoicing"
+      text: "Proposals, contracts and payment schedules combined into one simple flow that's easy to sign and pay."
+    - title: "Automated workflows"
+      text: "Follow-ups, payment reminders, questionnaires and pre-event check-ins that send themselves."
+    - title: "Client experience optimization"
+      text: "Every touchpoint mapped and polished, so clients feel taken care of from first inquiry to final thank-you."
+    - title: "Business process automation"
+      text: "Connecting HoneyBook to your calendar, email and other tools so information only gets entered once."
+  proof: "I built White Castle Events' entire HoneyBook system myself: workflows, contracts, invoices and branding. In 2026, nearly 4 in 5 clients who received a proposal booked."
+  best_for: "Event pros, creatives, coaches and service businesses who sell with proposals and contracts."
+  faq:
+    - q: "I already have HoneyBook. Can you fix my existing setup?"
+      a: "Yes. Many clients come to me with an account that's half set up. I'll audit what you have, keep what works and rebuild what doesn't, without disrupting projects already in progress."
+    - q: "Do you work with CRMs other than HoneyBook?"
+      a: "HoneyBook is my specialty, but the principles of a great client pipeline apply anywhere. If you use a different CRM, let's talk about what you need and whether I'm the right fit."
+  related: [ai-automation, strategy-consulting, websites]
+
+- slug: ai-automation
+  category: implementation
+  name: "AI & Business Automation"
+  short_name: "AI & Automation"
+  seo_title: "AI Implementation & Business Automation for Small Businesses | Lassmann & Co"
+  description: "Practical AI and automation for small businesses: custom AI workflows, automated admin, financial tracking and reporting, plus AI search visibility (AEO and GEO)."
+  headline: "Hire the robots. <em>Keep the humans for the good stuff.</em>"
+  lede: "AI won't run your business for you. But it can take a surprising amount of busywork off your plate, and help more customers find you. I find the hours you're losing to repetitive tasks and build practical systems to get them back."
+  index_line: "Custom AI workflows, admin automation, reporting and AI search visibility (AEO and GEO)."
+  symptoms:
+    - "I spend Sunday nights on spreadsheets and bookkeeping."
+    - "Everyone says use AI. I don't know where to start, or what's safe."
+    - "We retype the same information into four different places."
+    - "I have no idea if ChatGPT recommends my business, or my competitor."
+  why: "Every hour you spend on admin is an hour you don't spend selling, serving clients or resting. The goal isn't to automate everything. It's to automate the tasks that are repetitive, rule-based and draining, so your attention goes where it creates value. And as more customers ask AI tools for recommendations, being understood by those tools is quickly becoming the new SEO."
+  deliverables:
+    - title: "AI implementation"
+      text: "Choosing the right tools for your business and setting them up with clear, safe guidelines for your team."
+    - title: "Custom AI workflows"
+      text: "AI assistants and workflows for drafting, summarizing, research and customer communication, trained on how you work."
+    - title: "Administrative automation"
+      text: "Automated data entry, follow-ups, scheduling and file handling that run in the background."
+    - title: "Financial tracking and reporting"
+      text: "Automated dashboards that pull your sales and expenses together, so you know your numbers without the spreadsheet marathon."
+    - title: "AI search visibility (AEO and GEO)"
+      text: "Structuring your website and content so answer engines and generative AI tools can find, understand and recommend you."
+    - title: "Efficiency audit"
+      text: "A review of where your time goes, with a prioritized list of what to automate first for the biggest return."
+  proof: "The automation that saves me the most time isn't flashy. It's the financial tracking and analytics system I built for White Castle Events, which turned hours of manual bookkeeping into a dashboard that updates itself."
+  best_for: "Owners buried in admin, and businesses that want to use AI responsibly without becoming a tech company."
+  faq:
+    - q: "What is AEO and GEO?"
+      a: "Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) are about making your business easy for AI tools like ChatGPT, Perplexity and Google's AI Overviews to understand, trust and recommend. It builds on SEO with clear structure, direct answers to common questions, structured data and consistent information across the web."
+    - q: "Is AI safe to use with my client information?"
+      a: "It can be, with the right tools and rules. Part of every AI project is deciding what information goes where, choosing tools with appropriate privacy settings and documenting guidelines your team can follow."
+  related: [honeybook-crm, websites, strategy-consulting]
+
+- slug: social-media
+  category: implementation
+  name: "Social Media Optimization"
+  short_name: "Social Media"
+  seo_title: "Social Media Audits, Strategy & Profile Optimization | Lassmann & Co"
+  description: "Social media audits, profile optimization, content strategy and organic growth plans that build trust and bring in customers, not just followers."
+  headline: "Followers are nice. <em>Customers are better.</em>"
+  lede: "Social media is often the first place someone checks you out, and the place where they decide whether you're legit. I help you show up with a clear, consistent presence and a content plan that builds trust with the people who actually buy."
+  index_line: "Audits, profile optimization, content strategy and organic growth."
+  symptoms:
+    - "We post when we remember, and it shows."
+    - "Our profile doesn't say what we do or how to book."
+    - "We get likes from friends, not inquiries from customers."
+    - "I don't have time to figure out what to post."
+  why: "Before people contact you, they look you up. A polished, active profile with real proof is social proof in the most literal sense: it reassures people that others trust you too. A strategy turns random posting into a steady signal that you're the expert they've been looking for."
+  deliverables:
+    - title: "Social media audit"
+      text: "What's working, what isn't and what your best-performing content has in common."
+    - title: "Profile optimization"
+      text: "Bios, highlights, links and visuals that tell people what you do and how to book in seconds."
+    - title: "Content strategy"
+      text: "Content pillars, post ideas and a realistic posting rhythm you can actually keep up."
+    - title: "Competitive research"
+      text: "What's resonating in your industry, and how to stand out instead of blending in."
+    - title: "Brand consistency"
+      text: "Templates and guidelines that keep your feed recognizable and on brand."
+    - title: "Organic growth strategy"
+      text: "Engagement, partnerships and community tactics that grow the right audience without paid ads."
+  proof: "White Castle Events started with nothing but organic social and a Facebook Marketplace listing. That's where I learned what makes a stranger stop scrolling and start a conversation."
+  best_for: "Local and service businesses whose customers check Instagram or Facebook before they reach out."
+  faq:
+    - q: "Do you post for me?"
+      a: "My focus is the strategy, optimization and content plan that make your social media work. If you need ongoing content creation, we can talk about options, including working with a content creator I trust."
+    - q: "Which platforms should my business be on?"
+      a: "The ones your customers actually use. For most local service businesses that means Instagram, Facebook and a fully optimized Google Business Profile. We decide together based on your audience."
+  related: [branding, google-ads, strategy-consulting]

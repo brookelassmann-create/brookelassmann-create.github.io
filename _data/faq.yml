@@ -1,0 +1,40 @@
+# Frequently asked questions. `home: true` also shows it on the home page.
+# Answers marked REVIEW in the comment need Brooke's confirmation before launch.
+
+- q: "Who do you work with?"
+  home: true
+  a: "Small and midsize business owners who want a partner in both the thinking and the doing. My sweet spot is event and wedding professionals, owner-led service businesses and product or e-commerce brands, but I work with entrepreneurs in all kinds of industries, from brand-new startups to established companies that need to modernize."
+
+- q: "What's the difference between consulting and implementation?"
+  home: true
+  a: "Consulting is the thinking: I diagnose what's holding your business back and give you a clear plan, and you or your team carry it out. Implementation is the doing: I build it myself, whether that's your Google Ads, your HoneyBook system, your website or your automations. Many clients start with one and add the other. You never have to buy both."
+
+- q: "Do you take one-time projects, or only ongoing work?"
+  home: true
+  a: "Both. Some clients need one thing done well, like a HoneyBook setup or a brand strategy. Others want an ongoing partner for strategy and execution month to month. My packages are designed to grow with you, so you can start small, see results and expand from there."
+
+- q: "How much do your services cost?"
+  home: true
+  # REVIEW: no prices published by design.
+  a: "Every business is different, so I quote after I understand what you need. Packages range from a single strategy session to monthly partnerships, and I'll always give you a clear scope and price before any work begins. Book a free fit call and I'll point you to the option that makes the most sense for your budget."
+
+- q: "How long does a project take?"
+  # REVIEW: confirm Brooke is comfortable with this (no specific weeks promised).
+  a: "It depends on the scope. A strategy session happens in one sitting, while a brand, website or full HoneyBook build takes longer. You'll get a timeline with clear milestones in your proposal, before we start."
+
+- q: "Do you work remotely?"
+  a: "Yes. I'm based in Houston and happy to meet local clients in person, but most of my work happens over video calls, shared documents and the tools you already use, so I work with businesses across the United States."
+
+- q: "Do I need an advertising budget on top of your fee?"
+  a: "If we run paid ads, yes. Ad spend is paid directly to Google or Meta from your own account, separate from my fee, so you have full transparency and control over every dollar. I'll recommend a starting budget based on your goals and market."
+
+- q: "Will I own my website and accounts?"
+  # REVIEW: ownership commitment, confirm with Brooke.
+  a: "Yes. Your website, domain, ad accounts, HoneyBook account and content belong to your business. I work inside accounts set up in your name and make sure you have full access when the project ends."
+
+- q: "What do your AI and automation services actually involve?"
+  a: "Practical things that save time: automating follow-ups and data entry, building dashboards that track your numbers for you, setting up AI tools for drafting and research with clear guidelines, and making your business easier for AI search tools like ChatGPT to find and recommend. No hype, and nothing your team can't understand."
+
+- q: "How do we get started?"
+  home: true
+  a: "Fill out the inquiry form or book a free 30-minute fit call. I'll ask about your business, your goals and what's getting in the way. If we're a good fit, I'll recommend a starting point, often a Working Session or a Business Audit, and send a clear proposal. If we're not, I'll tell you, and point you somewhere better."

@@ -1,0 +1,63 @@
+# ─────────────────────────────────────────────────────────────
+#  Lassmann & Co — site settings
+#  Most day-to-day updates (email, phone, booking link, socials)
+#  happen right here. Change a value, commit, and the site rebuilds.
+# ─────────────────────────────────────────────────────────────
+
+title: "Lassmann & Co"
+tagline: "Strategy with sleeves rolled up."
+description: "Lassmann & Co is a Houston-based business consultancy led by Brooke Lassmann. Brand strategy, Google Ads, HoneyBook setup, websites and AI automation for small businesses, from plan to done."
+
+# The live address. If the repository is named <username>.github.io,
+# leave baseurl empty. Swap url for a custom domain later.
+url: "https://lassmannandco.github.io"
+baseurl: ""
+
+founder:
+  name: "Brooke Lassmann"
+  role: "Founder & Consultant"
+
+# ── Contact details ───────────────────────────────────────────
+# Leave a value empty ("") and the site hides it gracefully.
+email: ""            # e.g. "lassmannandco@gmail.com"
+phone: ""            # e.g. "(713) 555-0123"
+phone_link: ""       # digits only for tap-to-call, e.g. "+17135550123"
+city: "Houston"
+region: "TX"
+country: "US"
+
+# Google Calendar appointment schedule link for 30-minute fit calls.
+booking_url: ""
+
+# Google Apps Script web app URL that receives the inquiry form.
+# See apps-script/README.md for the 5-minute setup.
+form_endpoint: ""
+
+social:
+  instagram: ""      # full URL
+  linkedin: ""       # full URL
+  facebook: ""       # full URL
+
+# Proof links
+white_castle_url: "https://www.whitecastleevents.com"
+etsy_url: ""         # coloring page shop URL
+
+# ── Build settings (no need to touch) ─────────────────────────
+permalink: pretty
+markdown: kramdown
+timezone: America/Chicago
+exclude:
+  - apps-script/
+  - README.md
+  - MAINTENANCE.md
+  - Gemfile
+  - Gemfile.lock
+  - tools/
+  - vendor/
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+      permalink: "/insights/:title/"

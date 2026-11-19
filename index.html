@@ -1,0 +1,258 @@
+---
+layout: default
+seo_title: "Lassmann & Co | Business Strategy, Marketing & Automation Consultant in Houston"
+description: "Brooke Lassmann helps small business owners build stronger brands, smarter marketing and leaner operations, then rolls up her sleeves to do the work. Houston-based, working nationwide."
+---
+{%- assign strategy = site.data.services | where: "category", "strategy" -%}
+{%- assign impl = site.data.services | where: "category", "implementation" -%}
+
+<section class="on-dark hero" aria-labelledby="hero-title">
+  <div class="hero-grid">
+    <div class="hero-main">
+      <h1 id="hero-title">
+        <span class="line"><span>Your business</span></span>
+        <span class="line"><span>has <span class="accent">potential.</span></span></span>
+      </h1>
+      <p class="hero-kicker fade-up">Let's put it to work.</p>
+      <div class="hero-foot fade-up">
+        <p>Bringing fresh perspectives, intentional marketing and smarter technology to businesses ready for more.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="{{ '/contact/' | relative_url }}">Let's Get to Work</a>
+          <a class="link-arrow" href="{{ '/services/' | relative_url }}">Explore My Services <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+    <aside class="hero-index" aria-label="Services index">
+      <p class="eyebrow" style="margin:0">The index</p>
+      <ol>
+        <li><a href="{{ '/services/strategy-consulting/' | relative_url }}">Strategy</a></li>
+        <li><a href="{{ '/services/branding/' | relative_url }}">Branding</a></li>
+        <li><a href="{{ '/services/google-ads/' | relative_url }}">Google Ads</a></li>
+        <li><a href="{{ '/services/honeybook-crm/' | relative_url }}">HoneyBook + CRM</a></li>
+        <li><a href="{{ '/services/ai-automation/' | relative_url }}">AI + Automation</a></li>
+      </ol>
+      <svg class="badge-spin" viewBox="0 0 200 200" aria-hidden="true">
+        <defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+        <text font-family="Work Sans, sans-serif" font-size="15.5" letter-spacing="4.2" fill="currentColor"><textPath href="#circ">STRATEGY · IMPLEMENTATION · RESULTS ·</textPath></text>
+        <text x="100" y="114" text-anchor="middle" font-family="Playfair Display, serif" font-style="italic" font-size="44" fill="currentColor">L&amp;Co</text>
+      </svg>
+    </aside>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Brand strategy</span><span>Google Ads</span><span>HoneyBook</span><span>Customer psychology</span><span>Websites</span><span>AI automation</span><span>Growth plans</span><span>Meta Ads</span><span>SEO, AEO &amp; GEO</span>
+    <span>Brand strategy</span><span>Google Ads</span><span>HoneyBook</span><span>Customer psychology</span><span>Websites</span><span>AI automation</span><span>Growth plans</span><span>Meta Ads</span><span>SEO, AEO &amp; GEO</span>
+  </div>
+</div>
+
+<section class="section">
+  <div class="wrap statement-grid">
+    <p class="statement fade-up">Consultants hand you a plan and wish you luck. Agencies do what you tell them. <em>I do both halves.</em></p>
+    <div class="aside fade-up">
+      <p>I figure out what your business actually needs, then roll up my sleeves and build it. Strategy without execution is a nice PDF. Execution without strategy is expensive guessing.</p>
+      <p>Come to me to find out what's holding your business back, or to get one specific thing done properly. Either way, you get someone who thinks like an owner, because I am one.</p>
+      <a class="link-arrow" href="{{ '/about/' | relative_url }}">Meet Brooke <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section-tight" aria-labelledby="services-title" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="services-title">Think it through. <em>Then build it.</em></h2>
+      <p>Two ways to work together, one standard. Start with strategy, jump straight to implementation, or let me handle both.</p>
+    </div>
+    <div class="ledger">
+      <div class="ledger-col">
+        <p class="eyebrow">01 · The thinking</p>
+        <h3>Strategy &amp; Consulting</h3>
+        <p>For when you need clarity before you spend another dollar: what to fix, what to stop and where the real growth is.</p>
+        <ul class="ledger-list">
+          {%- for s in strategy %}
+          <li><a href="{{ '/services/' | append: s.slug | append: '/' | relative_url }}"><span class="name">{{ s.name }}</span><span class="arrow" aria-hidden="true">→</span><span class="desc">{{ s.index_line }}</span></a></li>
+          {%- endfor %}
+        </ul>
+      </div>
+      <div class="ledger-col">
+        <p class="eyebrow">02 · The doing</p>
+        <h3>Implementation &amp; Digital Solutions</h3>
+        <p>For when you know what you need and want it built right: campaigns, systems, websites and automations that run.</p>
+        <ul class="ledger-list">
+          {%- for s in impl %}
+          <li><a href="{{ '/services/' | append: s.slug | append: '/' | relative_url }}"><span class="name">{{ s.short_name }}</span><span class="arrow" aria-hidden="true">→</span><span class="desc">{{ s.index_line }}</span></a></li>
+          {%- endfor %}
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section bg-linen proof" aria-labelledby="proof-title">
+  <div class="wrap">
+    <p class="eyebrow">Experience &amp; credibility</p>
+    <h2 id="proof-title" class="fade-up">Not just studied. Not just practiced. <em>Proven.</em></h2>
+    <div class="stats">
+      <div class="stat fade-up">
+        <span class="num">B.A.</span>
+        <span class="label">Psychology, minor in Neuroscience</span>
+        <p>Why people buy, how they decide and what moves them to act. It's the foundation under every campaign I build.</p>
+      </div>
+      <div class="stat fade-up">
+        <span class="num">MBA</span>
+        <span class="label">Master of Business Administration</span>
+        <p>Strategy, management, financial decisions, profitability and growth. Marketing that ignores the numbers isn't strategy.</p>
+      </div>
+      <div class="stat fade-up">
+        <span class="num">5 <small>years</small></span>
+        <span class="label">Digital marketing agency experience</span>
+        <p>Developing and executing strategies for B2B and B2C clients across a wide range of industries.</p>
+      </div>
+      <div class="stat fade-up">
+        <span class="num">3</span>
+        <span class="label">Industries, independently</span>
+        <p>Freelance marketing for pest control, rail and industrial B2B, and event rentals. Very different buyers, same discipline.</p>
+      </div>
+      <div class="stat fade-up">
+        <span class="num">6 <small>figures</small></span>
+        <span class="label">White Castle Events, in two years</span>
+        <p>I built my own event rental company in Houston from a Marketplace listing into a six-figure business in just two years.</p>
+      </div>
+      <div class="stat fade-up">
+        <span class="num">2<small>×</small> 5</span>
+        <span class="label">Two five-figure Etsy shops</span>
+        <p>Two e-commerce businesses, each generating five figures in annual revenue. Proof the playbook works for products, too.</p>
+      </div>
+    </div>
+    <div class="lenses">
+      <div class="lens"><h3>Academic</h3><p>The research on how people think and decide.</p></div>
+      <div class="lens"><h3>Corporate</h3><p>The business frameworks behind profitable growth.</p></div>
+      <div class="lens"><h3>Agency</h3><p>Years of execution across industries and budgets.</p></div>
+      <div class="lens"><h3>Entrepreneurial</h3><p>My own money, my own risk, my own results.</p></div>
+    </div>
+    <p class="signoff fade-up">“I don't just advise business owners. <span>I am one.</span>”</p>
+  </div>
+</section>
+
+<section class="on-dark section" aria-labelledby="wce-title">
+  <div class="wrap feature">
+    <div>
+      <p class="eyebrow">Flagship case study</p>
+      <h2 id="wce-title" class="fade-up">From one Marketplace listing to <em>six figures.</em></h2>
+      <p class="fade-up">In 2023 I started White Castle Events, renting bounce houses, soft play, tables and chairs across Houston. Two years later it's a six-figure business, and every recommendation I make to clients has been tested on it first.</p>
+      <div class="metrics fade-up" style="margin:36px 0">
+        <div class="metric"><span class="num">6 fig.</span><span class="lbl">business built in two years</span></div>
+        <div class="metric"><span class="num">150+</span><span class="lbl">events booked for 2026</span></div>
+        <div class="metric"><span class="num">4 in 5</span><span class="lbl">proposals sent turned into bookings in 2026</span></div>
+      </div>
+      <a class="btn btn-light" href="{{ '/work/white-castle-events/' | relative_url }}">Read the full story</a>
+    </div>
+    <ol class="timeline fade-up">
+      <li><strong>Start scrappy</strong><span>Facebook Marketplace and organic social to prove demand before spending a dime.</span></li>
+      <li><strong>Pour fuel on it</strong><span>Google Ads once revenue was steady. The return came quickly.</span></li>
+      <li><strong>Play the long game</strong><span>SEO for compounding, free traffic.</span></li>
+      <li><strong>Let customers sell</strong><span>A referral program that rewards word of mouth.</span></li>
+      <li><strong>Get found by AI</strong><span>Website optimized for AI search tools.</span></li>
+      <li><strong>Systemize everything</strong><span>HoneyBook workflows, contracts, invoicing and automated financial tracking.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="who-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="who-title">Built for owners who are <em>ready for more.</em></h2>
+      <p>If you're the CEO, the marketing department and the IT person all before lunch, you're in the right place.</p>
+    </div>
+    <div class="audience">
+      <div class="aud fade-up">
+        <span class="tag">I speak your language</span>
+        <h3>Event &amp; wedding pros</h3>
+        <p>Planners, rentals, venues, photographers, florists and caterers. I run an event business, so I know your busy season, your inquiry rush and your Saturday nights.</p>
+      </div>
+      <div class="aud fade-up">
+        <span class="tag">Expertise for hire</span>
+        <h3>Service businesses</h3>
+        <p>Med spas, salons, coaches, consultants, home services and other owner-led businesses whose growth depends on trust, referrals and a smooth client experience.</p>
+      </div>
+      <div class="aud fade-up">
+        <span class="tag">From shop to brand</span>
+        <h3>Product &amp; e-commerce</h3>
+        <p>Etsy sellers, makers and online brands ready to grow beyond the marketplace with a real brand, smarter ads and systems that scale.</p>
+      </div>
+    </div>
+    <div class="also">
+      <span class="lbl">Also a fit:</span>
+      <span class="pill">Startups</span><span class="pill">Small &amp; midsize businesses</span><span class="pill">Established businesses that need modernizing</span><span class="pill">Owners without a marketing department</span><span class="pill">Businesses with growing pains</span>
+    </div>
+    <div class="instead fade-up">
+      <div class="old">
+        <h3>Instead of hiring…</h3>
+        <ul>
+          <li>A marketing manager</li>
+          <li>A brand strategist</li>
+          <li>An ads specialist</li>
+          <li>A web developer</li>
+          <li>An operations and systems person</li>
+        </ul>
+      </div>
+      <div>
+        <h3>…hire one partner who does all of it.</h3>
+        <p style="color:var(--on-dark-muted)">Senior-level strategy and hands-on execution, without the salaries, benefits or management overhead. Scale up when you're busy, scale back when you're not.</p>
+        <a class="link-arrow" href="{{ '/services/' | relative_url }}#packages">See how packages work <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="on-dark section" aria-labelledby="approach-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="approach-title">How we'll <em>work together</em></h2>
+      <p>Four steps, no mystery. You'll always know what I'm doing, why I'm doing it and what it's doing for your business.</p>
+    </div>
+    <div class="steps">
+      <div class="step fade-up"><span class="n">01</span><h3>Dig in</h3><p>I learn your business, your customers and your numbers. Lots of questions, no assumptions, and an honest read on what's working.</p></div>
+      <div class="step fade-up"><span class="n">02</span><h3>Draw the map</h3><p>A focused plan built around your goals: what to do first, what to skip and how we'll measure success.</p></div>
+      <div class="step fade-up"><span class="n">03</span><h3>Do the work</h3><p>Campaigns, systems, websites and automations, built properly. Or a clear playbook if your team is doing the building.</p></div>
+      <div class="step fade-up"><span class="n">04</span><h3>Dial it in</h3><p>We measure what happened, double down on what works and fix what doesn't. Good marketing gets better over time.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="why-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="why-title">Why owners <em>work with me</em></h2>
+      <p>No buzzwords and no templates, just the things I believe and the way I work because of them.</p>
+    </div>
+    <ol class="manifesto">
+      <li class="fade-up"><h3>I start with why people buy.</h3><p>Anyone can run an ad. My background in psychology and neuroscience means I start with what motivates your customers, then build marketing that speaks to it.</p></li>
+      <li class="fade-up"><h3>I think like an owner, because I am one.</h3><p>Every dollar I recommend you spend, I ask whether I'd spend it in my own business. Usually I already have.</p></li>
+      <li class="fade-up"><h3>I don't disappear after the plan.</h3><p>Strategy and execution live under one roof, so nothing gets lost in translation between the person who planned it and the person who builds it.</p></li>
+      <li class="fade-up"><h3>I connect marketing to revenue and operations.</h3><p>More leads don't help if follow-up is slow or delivery is chaos. I look at the whole system, from first click to final invoice.</p></li>
+      <li class="fade-up"><h3>I automate the busywork.</h3><p>If a task is repetitive and rule-based, it probably shouldn't be eating your evenings. I find those hours and give them back.</p></li>
+      <li class="fade-up"><h3>I build for your business, not from a template.</h3><p>Your market, your customers and your goals are specific. Your strategy should be too.</p></li>
+      <li class="fade-up"><h3>I've done it with my own money.</h3><p>A six-figure event company and two five-figure online shops. My advice comes from building revenue, not just studying it.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section bg-linen" aria-labelledby="faq-title">
+  <div class="wrap two-col">
+    <div>
+      <h2 id="faq-title">Good <em>questions</em></h2>
+      <p style="margin-top:20px"><a class="link-arrow" href="{{ '/faq/' | relative_url }}">See all FAQs <span aria-hidden="true">→</span></a></p>
+    </div>
+    <div class="faq">
+      {%- assign homefaq = site.data.faq | where: "home", true -%}
+      {%- for f in homefaq %}
+      <details>
+        <summary>{{ f.q }}</summary>
+        <div class="answer"><p>{{ f.a }}</p></div>
+      </details>
+      {%- endfor %}
+    </div>
+  </div>
+</section>

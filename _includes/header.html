@@ -1,0 +1,27 @@
+{%- assign light = page.light_header -%}
+<header class="site-header{% if light %} is-light{% endif %}">
+  <div class="wrap header-inner">
+    <nav class="nav-group" aria-label="Primary">
+      <a href="{{ '/services/' | relative_url }}"{% if page.url contains '/services/' %} aria-current="page"{% endif %}>Services</a>
+      <a href="{{ '/work/' | relative_url }}"{% if page.url contains '/work/' %} aria-current="page"{% endif %}>Work</a>
+      <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
+    </nav>
+    <a class="wordmark" href="{{ '/' | relative_url }}" aria-label="Lassmann and Co, home">Lassmann <span class="amp">&amp; Co</span></a>
+    <nav class="nav-group right" aria-label="Secondary">
+      <a href="{{ '/insights/' | relative_url }}"{% if page.url contains '/insights/' %} aria-current="page"{% endif %}>Insights</a>
+      <a href="{{ '/faq/' | relative_url }}"{% if page.url == '/faq/' %} aria-current="page"{% endif %}>FAQ</a>
+      <a class="btn btn-nav" href="{{ '/contact/' | relative_url }}">Let's Get to Work</a>
+    </nav>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile">
+    <ul>
+      <li><a href="{{ '/services/' | relative_url }}">Services</a></li>
+      <li><a href="{{ '/work/' | relative_url }}">Work</a></li>
+      <li><a href="{{ '/about/' | relative_url }}">About</a></li>
+      <li><a href="{{ '/insights/' | relative_url }}">Insights</a></li>
+      <li><a href="{{ '/faq/' | relative_url }}">FAQ</a></li>
+      <li><a class="btn {% if light %}btn-primary{% else %}btn-light{% endif %}" href="{{ '/contact/' | relative_url }}">Let's Get to Work</a></li>
+    </ul>
+  </nav>
+</header>

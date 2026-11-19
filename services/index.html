@@ -1,0 +1,90 @@
+---
+layout: default
+title: "Services"
+seo_title: "Consulting & Implementation Services for Small Businesses | Lassmann & Co"
+description: "Brand strategy, marketing and growth consulting, Google and Meta Ads, websites and SEO, HoneyBook setup, AI automation and social media optimization. Start small, see results, then grow."
+permalink: /services/
+breadcrumbs:
+  - name: Services
+    url: /services/
+---
+{%- assign strategy = site.data.services | where: "category", "strategy" -%}
+{%- assign impl = site.data.services | where: "category", "implementation" -%}
+<section class="on-dark page-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">Home</a><span aria-hidden="true">/</span><span>Services</span></nav>
+    <p class="eyebrow">Services</p>
+    <h1>The plan <em>and</em> the person to build it.</h1>
+    <p class="lede">Hire me to figure out what your business needs, to execute one specific project, or both. Every service below is available on its own or as part of an ongoing partnership.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="ledger">
+      <div class="ledger-col">
+        <p class="eyebrow">01 · The thinking</p>
+        <h2 style="font-size:clamp(30px,3.4vw,44px)">Strategy &amp; Consulting</h2>
+        <p style="color:var(--muted)">Clarity before you spend. I diagnose what's holding growth back and build the plan to fix it.</p>
+        <ul class="ledger-list">
+          {%- for s in strategy %}
+          <li><a href="{{ '/services/' | append: s.slug | append: '/' | relative_url }}"><span class="name">{{ s.name }}</span><span class="arrow" aria-hidden="true">→</span><span class="desc">{{ s.index_line }}</span></a></li>
+          {%- endfor %}
+        </ul>
+        <p style="margin-top:24px;color:var(--muted);font-size:15px">Includes marketing audits, business growth strategy, consumer behavior and customer journey strategy, lead generation and customer acquisition, competitive analysis and business process optimization.</p>
+      </div>
+      <div class="ledger-col">
+        <p class="eyebrow">02 · The doing</p>
+        <h2 style="font-size:clamp(30px,3.4vw,44px)">Implementation &amp; Digital Solutions</h2>
+        <p style="color:var(--muted)">Hands-on execution. The campaigns, systems and sites that turn the plan into revenue.</p>
+        <ul class="ledger-list">
+          {%- for s in impl %}
+          <li><a href="{{ '/services/' | append: s.slug | append: '/' | relative_url }}"><span class="name">{{ s.name }}</span><span class="arrow" aria-hidden="true">→</span><span class="desc">{{ s.index_line }}</span></a></li>
+          {%- endfor %}
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section bg-linen" id="packages" aria-labelledby="pk-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="pk-title">Start small. <em>See results.</em> Then grow.</h2>
+      <p>Trust is earned, so my packages are built as a ladder. Begin with a focused first step, and only take the next one when the last one has paid off.</p>
+    </div>
+    <div class="packages">
+      <div class="pkg fade-up">
+        <span class="step-no">Step one</span>
+        <h3>The Working Session</h3>
+        <p>A focused 90-minute strategy session on your biggest question, followed by a written action plan.</p>
+        <ul><li>Pre-session questionnaire</li><li>90 minutes of focused strategy</li><li>Written action plan</li></ul>
+        <p class="fit">Best for: DIY owners who want expert direction.</p>
+      </div>
+      <div class="pkg fade-up">
+        <span class="step-no">Step two</span>
+        <h3>The Business Audit</h3>
+        <p>A deep dive into your brand, marketing, technology and operations, with a prioritized 90-day roadmap.</p>
+        <ul><li>Full marketing and systems review</li><li>Competitor snapshot</li><li>90-day roadmap and walkthrough</li></ul>
+        <p class="fit">Best for: owners who want to know exactly where to focus.</p>
+      </div>
+      <div class="pkg fade-up">
+        <span class="step-no">Step three</span>
+        <h3>Signature Builds</h3>
+        <p>Fixed-scope projects with a clear finish line, done properly the first time.</p>
+        <ul><li>Brand Foundations</li><li>HoneyBook Done-Right</li><li>Google Ads Launch</li><li>Websites and landing pages</li></ul>
+        <p class="fit">Best for: a specific project you want off your plate.</p>
+      </div>
+      <div class="pkg fade-up">
+        <span class="step-no">Step four</span>
+        <h3>Partnerships</h3>
+        <p>Ongoing monthly support that grows with you, from advice to a true right hand.</p>
+        <ul><li><strong>Advisor:</strong> strategy and accountability</li><li><strong>Partner:</strong> strategy plus one hands-on area</li><li><strong>Right Hand:</strong> strategy and execution across your marketing and operations</li></ul>
+        <p class="fit">Best for: owners who want a long-term partner.</p>
+      </div>
+    </div>
+    <p class="ladder-arrow">Every step stands on its own. Each one makes the next one smarter.</p>
+    <p style="margin-top:32px;max-width:60ch">Pricing depends on scope, so I quote after a free 30-minute fit call. You'll always get a clear proposal with the price, deliverables and timeline before any work begins.</p>
+    <a class="btn btn-primary" href="{{ '/contact/' | relative_url }}">Find my starting point</a>
+  </div>
+</section>

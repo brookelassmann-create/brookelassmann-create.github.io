@@ -1,0 +1,31 @@
+---
+layout: default
+title: "Insights"
+seo_title: "Insights: Marketing, HoneyBook, Google Ads & AI for Small Businesses | Lassmann & Co"
+description: "Practical articles for small business owners on marketing strategy, Google Ads, HoneyBook, automation and AI search, from Brooke Lassmann of Lassmann & Co."
+permalink: /insights/
+breadcrumbs:
+  - name: Insights
+    url: /insights/
+---
+<section class="on-dark page-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">Home</a><span aria-hidden="true">/</span><span>Insights</span></nav>
+    <p class="eyebrow">Insights</p>
+    <h1>Useful things, <em>written down.</em></h1>
+    <p class="lede">Practical notes on marketing, systems and growth for owners who'd rather do it right than do it twice. No fluff, no recycled listicles.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap">
+    <div class="post-list">
+      {%- for post in site.posts %}
+      <a class="post-item fade-up" href="{{ post.url | relative_url }}">
+        <div><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time><br><span class="cat">{{ post.category }}</span></div>
+        <div><h3>{{ post.title }}</h3><p>{{ post.description }}</p></div>
+        <span aria-hidden="true" style="color:var(--oxblood)">→</span>
+      </a>
+      {%- endfor %}
+    </div>
+  </div>
+</section>

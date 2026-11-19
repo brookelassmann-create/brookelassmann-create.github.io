@@ -1,0 +1,39 @@
+---
+layout: default
+---
+<article>
+  <header class="on-dark page-hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">Home</a><span aria-hidden="true">/</span><a href="{{ '/insights/' | relative_url }}">Insights</a></nav>
+      <p class="eyebrow">{{ page.category | default: "Insights" }}</p>
+      <h1 style="max-width:18ch;font-size:clamp(42px,6.4vw,92px)">{{ page.title }}</h1>
+      {% if page.dek %}<p class="lede">{{ page.dek }}</p>{% endif %}
+      <p class="post-meta">By {{ site.founder.name }} · <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time> · {{ content | number_of_words | divided_by: 220 | plus: 1 }} min read</p>
+    </div>
+  </header>
+  <div class="section">
+    <div class="wrap">
+      <div class="prose" style="margin:0 auto">
+        {% if page.tldr %}<div class="tldr"><strong>The short version</strong>{{ page.tldr }}</div>{% endif %}
+        {{ content }}
+        <hr class="rule" style="margin:56px 0 28px">
+        <p><strong>Written by {{ site.founder.name }}</strong>, founder of Lassmann &amp; Co. MBA, psychology and neuroscience background, and owner of a six-figure event rental business in Houston. <a href="{{ '/about/' | relative_url }}">More about Brooke</a>.</p>
+        {% if page.related_service %}{% assign r = site.data.services | where: "slug", page.related_service | first %}<p>Related service: <a href="{{ '/services/' | append: r.slug | append: '/' | relative_url }}">{{ r.name }}</a></p>{% endif %}
+      </div>
+    </div>
+  </div>
+</article>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": {{ page.title | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "datePublished": "{{ page.date | date_to_xmlschema }}",
+  "dateModified": "{{ page.last_modified_at | default: page.date | date_to_xmlschema }}",
+  "author": { "@id": "{{ '/#brooke' | absolute_url }}" },
+  "publisher": { "@id": "{{ '/#business' | absolute_url }}" },
+  "mainEntityOfPage": "{{ page.url | absolute_url }}",
+  "image": "{{ '/assets/img/og-image.png' | absolute_url }}"
+}
+</script>

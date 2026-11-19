@@ -1,0 +1,40 @@
+---
+layout: default
+title: "Frequently Asked Questions"
+seo_title: "FAQ: Working With Lassmann & Co | Consulting, Pricing, Timelines & More"
+description: "Answers about working with Lassmann & Co: who I work with, consulting vs implementation, pricing, timelines, remote work, ad budgets, website ownership, AI services and how to get started."
+permalink: /faq/
+breadcrumbs:
+  - name: FAQ
+    url: /faq/
+---
+<section class="on-dark page-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">Home</a><span aria-hidden="true">/</span><span>FAQ</span></nav>
+    <p class="eyebrow">Frequently asked questions</p>
+    <h1>Ask away. <em>Seriously.</em></h1>
+    <p class="lede">The short answers to the questions I hear most. If yours isn't here, ask me on a fit call. That's what it's for.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap two-col">
+    <div><h2>The <em>essentials</em></h2></div>
+    <div class="faq">
+      {%- for f in site.data.faq %}
+      <details{% if forloop.first %} open{% endif %}>
+        <summary>{{ f.q }}</summary>
+        <div class="answer"><p>{{ f.a }}</p></div>
+      </details>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {%- for f in site.data.faq -%}{ "@type": "Question", "name": {{ f.q | jsonify }}, "acceptedAnswer": { "@type": "Answer", "text": {{ f.a | jsonify }} } }{% unless forloop.last %},{% endunless %}{%- endfor -%}
+  ]
+}
+</script>

@@ -1,0 +1,119 @@
+---
+layout: default
+title: "Contact"
+seo_title: "Contact Lassmann & Co | Book a Free 30-Minute Fit Call"
+description: "Tell me about your business. Start an inquiry or book a free 30-minute fit call with Brooke Lassmann, Houston-based business and marketing consultant working nationwide."
+permalink: /contact/
+hide_cta: true
+breadcrumbs:
+  - name: Contact
+    url: /contact/
+---
+<section class="on-dark page-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">Home</a><span aria-hidden="true">/</span><span>Contact</span></nav>
+    <p class="eyebrow">Let's get to work</p>
+    <h1>Tell me about <em>your business.</em></h1>
+    <p class="lede">The more you share, the more useful our first conversation will be. I read every inquiry personally and will follow up to set up a free 30-minute fit call.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split split-form">
+    <form id="inquiry-form" novalidate data-endpoint="{{ site.form_endpoint }}" data-thanks="{{ '/thank-you/' | relative_url }}">
+      <div class="form-grid">
+        <div class="field"><label for="f-name">Name <span class="req" aria-hidden="true">*</span></label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="f-email">Email <span class="req" aria-hidden="true">*</span></label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
+        <div class="field"><label for="f-biz">Business name <span class="req" aria-hidden="true">*</span></label><input id="f-biz" name="business" autocomplete="organization" required></div>
+        <div class="field"><label for="f-ind">Industry</label><input id="f-ind" name="industry" placeholder="e.g. wedding planning, med spa, e-commerce"></div>
+        <div class="field"><label for="f-site">Current website <span class="hint">(if you have one)</span></label><input id="f-site" name="website" type="text" inputmode="url" placeholder="yourbusiness.com"></div>
+
+        <fieldset class="field full">
+          <legend>Services you're interested in <span class="hint">(choose any)</span></legend>
+          <div class="checks">
+            {%- for s in site.data.services %}
+            <label><input type="checkbox" name="services" value="{{ s.short_name }}" data-slug="{{ s.slug }}"> {{ s.name }}</label>
+            {%- endfor %}
+            <label><input type="checkbox" name="services" value="Working Session"> A one-time Working Session</label>
+            <label><input type="checkbox" name="services" value="Business Audit"> A full Business Audit</label>
+            <label><input type="checkbox" name="services" value="Not sure yet"> Not sure yet, help me figure it out</label>
+          </div>
+        </fieldset>
+
+        <div class="field full"><label for="f-chal">What's your biggest business challenge right now? <span class="req" aria-hidden="true">*</span></label><textarea id="f-chal" name="challenges" required></textarea></div>
+        <div class="field full"><label for="f-goals">What would success look like 12 months from now?</label><textarea id="f-goals" name="goals"></textarea></div>
+
+        <div class="field">
+          <label for="f-budget">Estimated budget</label>
+          <select id="f-budget" name="budget">
+            <option value="">Select a range</option>
+            <option>Under $1,000</option>
+            <option>$1,000 to $2,500</option>
+            <option>$2,500 to $5,000</option>
+            <option>$5,000 to $10,000</option>
+            <option>$10,000+</option>
+            <option>Monthly partnership, let's discuss</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-time">Desired timeline</label>
+          <select id="f-time" name="timeline">
+            <option value="">Select a timeline</option>
+            <option>As soon as possible</option>
+            <option>Within 1 month</option>
+            <option>1 to 3 months</option>
+            <option>3 to 6 months</option>
+            <option>Just exploring</option>
+          </select>
+        </div>
+        <div class="field full"><label for="f-more">Anything else I should know?</label><textarea id="f-more" name="additional" style="min-height:100px"></textarea></div>
+        <div class="field full">
+          <label for="f-heard">How did you hear about me?</label>
+          <input id="f-heard" name="referral_source" placeholder="Google, Instagram, a friend…">
+        </div>
+        <div class="hp" aria-hidden="true"><label for="f-hp">Leave this empty</label><input id="f-hp" name="company_url_hp" tabindex="-1" autocomplete="off"></div>
+      </div>
+      <p style="font-size:14px;color:var(--muted);margin-top:22px">Your information is only used to respond to your inquiry. Never sold, never shared.</p>
+      <button class="btn btn-primary" type="submit" style="margin-top:8px">Send my inquiry</button>
+      <p class="form-status" role="status" aria-live="polite"></p>
+    </form>
+
+    <aside class="contact-side">
+      <div class="box">
+        <h3>Prefer to pick a time?</h3>
+        <p style="color:var(--muted)">Book a free 30-minute fit call. We'll talk about your business, your goals and whether I'm the right partner.</p>
+        {% if site.booking_url != "" %}<a class="btn btn-primary" href="{{ site.booking_url }}" target="_blank" rel="noopener">Book a fit call</a>{% else %}<p><span class="todo">Booking link coming soon</span></p>{% endif %}
+      </div>
+      <div class="box">
+        <h3>Direct lines</h3>
+        <p style="color:var(--muted)">
+          {% if site.email != "" %}<a href="mailto:{{ site.email }}">{{ site.email }}</a><br>{% else %}<span class="todo">Email coming soon</span><br>{% endif %}
+          {% if site.phone != "" %}<a href="tel:{{ site.phone_link }}">{{ site.phone }}</a>{% else %}<span class="todo">Phone coming soon</span>{% endif %}
+        </p>
+      </div>
+      <div class="box">
+        <h3>What happens next</h3>
+        <ol style="padding-left:18px;color:var(--muted);margin:0">
+          <li>I review your inquiry personally.</li>
+          <li>We meet for a free 30-minute fit call.</li>
+          <li>If we're a fit, you get a clear proposal with scope, price and timeline.</li>
+        </ol>
+      </div>
+      <div class="box">
+        <h3>Where I work</h3>
+        <p style="color:var(--muted);margin:0">Based in {{ site.city }}, {{ site.region }}. Working with businesses across the United States.</p>
+      </div>
+    </aside>
+  </div>
+</section>
+<script>
+  // Pre-check a service when arriving from a service page (?service=slug)
+  (function () {
+    var p = new URLSearchParams(location.search).get('service');
+    if (!p) return;
+    var box = document.querySelector('input[data-slug="' + p.replace(/[^a-z-]/g, '') + '"]');
+    if (box) box.checked = true;
+  })();
+</script>

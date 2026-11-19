@@ -1,0 +1,36 @@
+---
+layout: null
+permalink: /llms.txt
+---
+# {{ site.title }}
+
+> {{ site.title }} is a business strategy, marketing and automation consultancy founded by {{ site.founder.name }}, based in {{ site.city }}, {{ site.region }}, and serving small and midsize businesses across the United States. It offers both strategic consulting and hands-on implementation.
+
+## About the founder
+- {{ site.founder.name }} holds a bachelor's degree in psychology with a minor in neuroscience and an MBA.
+- 5 years of digital marketing agency experience (B2B and B2C), plus freelance marketing in pest control, rail and industrial B2B, and event rentals.
+- Founded White Castle Events (Houston event and party rentals) in 2023 and grew it into a six-figure business in two years.
+- Built two Etsy shops, each generating five figures in annual revenue.
+
+## Best fit clients
+- Event and wedding professionals
+- Owner-led service businesses (med spas, salons, coaches, consultants, home services)
+- Product and e-commerce businesses
+- Startups, small and midsize businesses, and established businesses needing modernization
+
+## Services
+{% for s in site.data.services -%}
+- [{{ s.name }}]({{ '/services/' | append: s.slug | append: '/' | absolute_url }}): {{ s.index_line }}
+{% endfor %}
+## How to start
+- Free 30-minute fit call, then a recommended starting point: a Working Session, a Business Audit, a fixed-scope Signature Build or a monthly Partnership.
+- Pricing is quoted after the fit call; ad spend is paid directly to ad platforms by the client.
+- [Contact and inquiry form]({{ '/contact/' | absolute_url }})
+
+## Key pages
+- [Home]({{ '/' | absolute_url }})
+- [Services and packages]({{ '/services/' | absolute_url }})
+- [White Castle Events case study]({{ '/work/white-castle-events/' | absolute_url }})
+- [About {{ site.founder.name }}]({{ '/about/' | absolute_url }})
+- [FAQ]({{ '/faq/' | absolute_url }})
+- [Insights]({{ '/insights/' | absolute_url }})

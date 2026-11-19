@@ -1,0 +1,20 @@
+---
+layout: default
+title: "Thank You"
+description: "Thanks for reaching out to Lassmann & Co."
+permalink: /thank-you/
+noindex: true
+hide_cta: true
+---
+<section class="on-dark page-hero" style="min-height:70vh">
+  <div class="wrap">
+    <p class="eyebrow">Inquiry received</p>
+    <h1>Thank you. <em>Consider it in good hands.</em></h1>
+    <p class="lede">I'll read your inquiry personally and be in touch soon to set up your fit call. In the meantime, a little reading while you wait.</p>
+    <div class="hero-ctas">
+      {% if site.booking_url != "" %}<a class="btn btn-light" href="{{ site.booking_url }}" target="_blank" rel="noopener">Book your fit call now</a>{% endif %}
+      <a class="link-arrow" href="{{ '/work/white-castle-events/' | relative_url }}">Read the White Castle Events story <span aria-hidden="true">→</span></a>
+      <a class="link-arrow" href="{{ '/insights/' | relative_url }}">Browse Insights <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
