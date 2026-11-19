@@ -13,8 +13,8 @@
   --linen: #E5D7C8;
   --oxblood: #5A0E17;       /* primary accent on light grounds */
   --oxblood-dark: #43090F;
-  --champagne: #EBC3C3;     /* blush, lightened for dark grounds */
-  --rose: #DCAFAF;          /* dusty pink */
+  --champagne: #EFD3CE;     /* blush, lightened for dark grounds */
+  --rose: #E4C6C1;          /* dusty pink */
   --emerald: #0F2B23;       /* deep emerald secondary */
   --emerald-line: #22443A;
   --charcoal: #2A2120;
@@ -584,8 +584,8 @@ fieldset.field { border: 0; padding: 0; margin: 0; min-width: 0; }
 /* Colored heading accents + scannable text */
 h1 em, h2 em, h3 em, .statement em { color: var(--oxblood); }
 .on-dark h1 em, .on-dark h2 em, .on-dark h3 em, .on-emerald h2 em, .on-emerald h3 em { color: var(--champagne); }
-.hl { color: var(--oxblood); font-weight: 600; background: linear-gradient(transparent 62%, rgba(220,175,175,.35) 62%); padding: 0 2px; }
-.on-dark .hl { color: var(--ivory); background: linear-gradient(transparent 62%, rgba(235,195,195,.35) 62%); }
+.hl { color: var(--oxblood); font-weight: 600; background: linear-gradient(transparent 62%, rgba(228,198,193,.35) 62%); padding: 0 2px; }
+.on-dark .hl { color: var(--ivory); background: linear-gradient(transparent 62%, rgba(239,211,206,.35) 62%); }
 .lead-sm { font-family: var(--serif); font-size: clamp(22px, 2vw, 27px); line-height: 1.35; color: var(--ink); margin-bottom: 18px; }
 .ticks { list-style: none; margin: 0 0 22px; padding: 0; display: grid; gap: 10px; }
 .ticks li { position: relative; padding-left: 30px; }
@@ -656,7 +656,7 @@ h1 em, h2 em, h3 em, .statement em { color: var(--oxblood); }
   background: var(--oxblood); color: var(--ivory); padding: clamp(32px, 4vw, 56px); display: flex; flex-direction: column; gap: 14px;
   position: relative; overflow: hidden;
 }
-.switch-panel::after { content: ""; position: absolute; right: -90px; bottom: -90px; width: 260px; height: 260px; border-radius: 50%; border: 1px solid rgba(235,195,195,.35); box-shadow: 0 0 0 40px rgba(235,195,195,.06); pointer-events: none; }
+.switch-panel::after { content: ""; position: absolute; right: -90px; bottom: -90px; width: 260px; height: 260px; border-radius: 50%; border: 1px solid rgba(239,211,206,.35); box-shadow: 0 0 0 40px rgba(239,211,206,.06); pointer-events: none; }
 .js .switch-panel { position: absolute; inset: 0; opacity: 0; visibility: hidden; transform: translateY(12px); transition: opacity .4s var(--ease), transform .4s var(--ease), visibility .4s; }
 .js .switch-panel.is-active { opacity: 1; visibility: visible; transform: none; }
 .switch-panel .eyebrow { color: var(--champagne); margin: 0; }
@@ -664,7 +664,7 @@ h1 em, h2 em, h3 em, .statement em { color: var(--oxblood); }
 .switch-panel h3 em { color: var(--champagne); }
 .switch-panel p { color: var(--on-dark-muted); margin: 0; }
 .switch-panel ul { list-style: none; margin: 8px 0 auto; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 20px; }
-.switch-panel li { padding-top: 10px; border-top: 1px solid rgba(235,195,195,.3); font-size: 15px; }
+.switch-panel li { padding-top: 10px; border-top: 1px solid rgba(239,211,206,.3); font-size: 15px; }
 .switch-panel .btn { align-self: flex-start; margin-top: 20px; color: var(--oxblood); }
 .no-js-note { display: none; }
 
@@ -744,3 +744,35 @@ h1 em, h2 em, h3 em, .statement em { color: var(--oxblood); }
 .viz-shops > div:last-child i:nth-child(1) { transition-delay: .5s; } .viz-shops > div:last-child i:nth-child(2) { transition-delay: .65s; }
 .viz-shops > div:last-child i:nth-child(3) { transition-delay: .8s; } .viz-shops > div:last-child i:nth-child(4) { transition-delay: .95s; } .viz-shops > div:last-child i:nth-child(5) { transition-delay: 1.1s; }
 @media (prefers-reduced-motion: reduce) { .viz i { transform: none !important; } .viz-dots i:not(.off) { background: var(--oxblood); } }
+
+/* Odometer for six figures */
+.odo { align-items: center; gap: 2px; font-family: var(--serif); font-size: 30px; line-height: 1; color: var(--oxblood); height: 44px; }
+.odo .sym { padding: 0 2px; }
+.odo .wheel { display: inline-block; height: 1em; overflow: hidden; background: var(--ivory); border: 1px solid var(--line); padding: 4px 5px; box-sizing: content-box; }
+.odo .wheel > span { display: block; text-align: center; transform: translateY(0); transition: transform 1.6s cubic-bezier(.15,.8,.2,1); }
+.stat.is-in .odo .wheel > span { transform: translateY(calc(var(--d) * -1em - 10em * 0)); }
+.odo .wheel:nth-of-type(2) > span { transition-delay: .1s; } .odo .wheel:nth-of-type(3) > span { transition-delay: .25s; }
+.odo .wheel:nth-of-type(4) > span { transition-delay: .4s; } .odo .wheel:nth-of-type(5) > span { transition-delay: .55s; }
+.odo .wheel:nth-of-type(6) > span { transition-delay: .7s; } .odo .wheel:nth-of-type(7) > span { transition-delay: .85s; }
+.js .stat:not(.is-in) .odo .wheel > span { transform: translateY(-9em); }
+@media (prefers-reduced-motion: reduce) { .odo .wheel > span { transform: translateY(calc(var(--d) * -1em)) !important; } }
+
+/* More emerald + pink at the top */
+.hero-index { background: var(--emerald); color: var(--ivory); }
+.hero-index .eyebrow { color: var(--champagne); }
+.hero-index a { color: var(--ivory); border-bottom-color: var(--emerald-line); }
+.hero-index a::before { color: var(--champagne); }
+.hero-index a:hover { color: var(--champagne); }
+.badge-spin { color: var(--champagne); }
+.marquee { background: var(--emerald); border-color: var(--emerald); }
+.marquee-track { color: var(--champagne); }
+.marquee-track span::after { color: var(--ivory); }
+.switch-panel { background: var(--emerald); }
+.switch-panel::after { border-color: rgba(239,211,206,.35); box-shadow: 0 0 0 40px rgba(239,211,206,.06); }
+.switch-panel .btn { color: var(--emerald); }
+.switch-panel li { border-top-color: rgba(239,211,206,.28); }
+.odo .wheel { padding: 0 6px; height: 1.2em; }
+.odo .wheel > span { line-height: 1.2em; }
+.stat.is-in .odo .wheel > span { transform: translateY(calc(var(--d) * -1.2em)); }
+.js .stat:not(.is-in) .odo .wheel > span { transform: translateY(-10.8em); }
+@media (prefers-reduced-motion: reduce) { .odo .wheel > span { transform: translateY(calc(var(--d) * -1.2em)) !important; } }
