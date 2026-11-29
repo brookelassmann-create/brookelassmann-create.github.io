@@ -3,68 +3,141 @@ layout: default
 seo_title: "Lassmann & Co | Business Strategy, Marketing & Automation Consultant in Houston"
 description: "Brooke Lassmann helps small business owners build stronger brands, smarter marketing and leaner operations, then rolls up her sleeves to do the work. Houston-based, working nationwide."
 ---
-{%- assign strategy = site.data.services | where: "category", "strategy" -%}
-{%- assign impl = site.data.services | where: "category", "implementation" -%}
 
-<section class="s-hero" aria-labelledby="hero-title">
+<section class="hero s-hero" aria-labelledby="hero-title">
   <div class="wrap s-hero-grid">
     <div>
-      <h1 id="hero-title">Your business has potential. <em>Let's put it to work.</em></h1>
-      <p class="s-label">Strategy and hands-on help for small business owners</p>
-      <a class="btn btn-pill btn-rose" href="{{ '/contact/' | relative_url }}">Book a free fit call</a>
+      <h1 id="hero-title">
+        <span class="line"><span>Your business</span></span>
+        <span class="line"><span>has potential.</span></span>
+        <span class="line"><span><em>Let's put it to work.</em></span></span>
+      </h1>
+      <p class="s-label fade-up">Strategy and hands-on help for small business owners</p>
+      <div class="s-hero-ctas fade-up">
+        <a class="btn btn-pill btn-rose" href="{{ '/contact/' | relative_url }}">Book a free fit call</a>
+        <a class="s-link s-link-light" href="{{ '/services/' | relative_url }}">Explore services</a>
+      </div>
     </div>
-    <figure class="s-hero-photo">
-      <img src="{{ '/assets/img/brooke.jpg' | relative_url }}" alt="Brooke Lassmann, founder of Lassmann &amp; Co" width="1000" height="994">
-    </figure>
+    <div class="s-hero-badge" aria-hidden="true">
+      <svg class="badge-spin" viewBox="0 0 200 200">
+        <defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+        <text font-family="Inter, sans-serif" font-size="14.5" font-weight="600" letter-spacing="4.4" fill="currentColor"><textPath href="#circ">STRATEGY · IMPLEMENTATION · RESULTS ·</textPath></text>
+      </svg>
+      <span class="s-badge-mark">L<em>&amp;</em>Co</span>
+    </div>
   </div>
 </section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Brand strategy</span><span>Google Ads</span><span>HoneyBook</span><span>Customer psychology</span><span>Websites</span><span>AI automation</span><span>Growth plans</span><span>Meta Ads</span><span>SEO, AEO &amp; GEO</span>
+    <span>Brand strategy</span><span>Google Ads</span><span>HoneyBook</span><span>Customer psychology</span><span>Websites</span><span>AI automation</span><span>Growth plans</span><span>Meta Ads</span><span>SEO, AEO &amp; GEO</span>
+  </div>
+</div>
 
 <section class="s-section" aria-labelledby="intro-title">
   <div class="wrap s-split">
-    <h2 id="intro-title">Some businesses need a plan. Some need a pair of hands. Most need both.</h2>
-    <div>
-      <p>I'm Brooke. I help owners figure out what their business actually needs, then I help build it. I run my own business alongside a full-time job, so I know what it's like to do it all with limited time.</p>
-      <a class="s-link" href="{{ '/about/' | relative_url }}">More about me</a>
+    <h2 id="intro-title" class="fade-up">I help you figure out what your business actually needs. <em>Then I help build it.</em></h2>
+    <div class="fade-up">
+      <p>A plan when you need direction, a pair of hands when you need it done, or both. I've built my own business from one listing to six figures, so the advice comes from doing it.</p>
+      <a class="s-link" href="{{ '/about/' | relative_url }}">Meet Brooke</a>
     </div>
   </div>
 </section>
 
-<section class="s-section s-tight" aria-labelledby="services-title">
+<section class="s-section s-maroon" aria-labelledby="who-title">
   <div class="wrap">
-    <h2 id="services-title" class="s-center">How I can help</h2>
-    <div class="s-card s-card-wide">
+    <h2 id="who-title" class="s-center">Built for owners ready for <em class="rotator" data-words="more.|growth.|a plan.|real systems.|their weekends back."><span>more.</span></em></h2>
+    <p class="s-center s-sub">Event and wedding pros, service businesses, and product shops ready to grow.</p>
+  </div>
+  <div class="ticker" aria-hidden="true"><div class="ticker-track">
+    <span>Wedding planners</span><span>Party rentals</span><span>Venues</span><span>Photographers</span><span>Florists</span><span>Caterers</span><span>Med spas</span><span>Salons</span><span>Coaches</span><span>Consultants</span><span>Home services</span><span>Etsy sellers</span><span>Online boutiques</span><span>Startups</span>
+    <span>Wedding planners</span><span>Party rentals</span><span>Venues</span><span>Photographers</span><span>Florists</span><span>Caterers</span><span>Med spas</span><span>Salons</span><span>Coaches</span><span>Consultants</span><span>Home services</span><span>Etsy sellers</span><span>Online boutiques</span><span>Startups</span>
+  </div></div>
+</section>
+
+<section class="s-section" aria-labelledby="services-title">
+  <div class="wrap">
+    <h2 id="services-title" class="s-center fade-up">How I can help</h2>
+    <div class="s-card s-card-wide fade-up">
       <ul class="s-list s-list-2">
         {%- for s in site.data.services %}
-        <li><a href="{{ '/services/' | append: s.slug | append: '/' | relative_url }}"><strong>{{ s.short_name }}</strong><span>{{ s.index_line }}</span></a></li>
+        <li><a href="{{ '/services/' | append: s.slug | append: '/' | relative_url }}"><strong>{{ s.short_name }} <span class="s-arr" aria-hidden="true">→</span></strong><span>{{ s.index_line }}</span></a></li>
         {%- endfor %}
       </ul>
     </div>
-    <p class="s-center"><a class="s-link" href="{{ '/services/' | relative_url }}">See all services</a></p>
+    <p class="s-center"><a class="s-link" href="{{ '/services/' | relative_url }}#quiz">Not sure where to start? Take the 30-second quiz</a></p>
   </div>
 </section>
 
-<section class="s-section s-band" aria-labelledby="wce-title">
+<section class="s-section s-band proof" aria-labelledby="proof-title">
+  <div class="wrap">
+    <h2 id="proof-title" class="fade-up">Not just studied. <em>Proven.</em></h2>
+    <div class="stats">
+      <div class="stat fade-up">
+        <span class="num" style="white-space:nowrap">MBA <small>+</small> Psych</span>
+        <span class="label">Strategy meets why people buy</span>
+      </div>
+      <div class="stat fade-up">
+        <span class="num" style="white-space:nowrap">B2B <small>&amp;</small> B2C</span>
+        <span class="label">Agency, freelance and in-house</span>
+      </div>
+      <div class="stat fade-up">
+        <span class="num"><span data-count="4">4</span> <small>in</small> 5</span>
+        <div class="viz viz-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="off"></i></div>
+        <span class="label">White Castle Events proposals that booked in 2026</span>
+      </div>
+      <div class="stat fade-up">
+        <span class="num"><span data-count="6">6</span> <small>figures</small></span>
+        <div class="viz odo" aria-hidden="true"><span class="sym">$</span><span class="wheel" style="--d:1"><span>0<br>1<br>2<br>3<br>4<br>5<br>6<br>7<br>8<br>9</span></span><span class="wheel" style="--d:0"><span>0<br>1<br>2<br>3<br>4<br>5<br>6<br>7<br>8<br>9</span></span><span class="wheel" style="--d:0"><span>0<br>1<br>2<br>3<br>4<br>5<br>6<br>7<br>8<br>9</span></span><span class="sym">,</span><span class="wheel" style="--d:0"><span>0<br>1<br>2<br>3<br>4<br>5<br>6<br>7<br>8<br>9</span></span><span class="wheel" style="--d:0"><span>0<br>1<br>2<br>3<br>4<br>5<br>6<br>7<br>8<br>9</span></span><span class="wheel" style="--d:0"><span>0<br>1<br>2<br>3<br>4<br>5<br>6<br>7<br>8<br>9</span></span><span class="sym">+</span></div>
+        <span class="label">White Castle Events, built in two years</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s-section" aria-labelledby="wce-title">
   <div class="wrap s-split s-split-media">
-    <img class="s-shot" src="{{ '/assets/img/work/wce-home.jpg' | relative_url }}" alt="The White Castle Events website homepage" loading="lazy">
-    <div>
+    <img class="s-shot fade-up" src="{{ '/assets/img/work/wce-home.jpg' | relative_url }}" alt="The White Castle Events website homepage" loading="lazy">
+    <div class="fade-up">
       <p class="s-label">My own business</p>
-      <h2 id="wce-title">From one Marketplace listing to six figures in two years.</h2>
+      <h2 id="wce-title">From one Marketplace listing to <em>six figures.</em></h2>
       <p>In 2023 I started White Castle Events, a party rental company in Houston. It's where I test everything I recommend to clients.</p>
       <ul class="s-facts">
-        <li><strong>4 in 5</strong> clients who got a proposal booked in 2026</li>
-        <li><strong>150+</strong> events booked for 2026</li>
+        <li><strong data-count="150" data-suffix="+">150+</strong> events booked for 2026</li>
       </ul>
-      <a class="s-link" href="{{ '/work/white-castle-events/' | relative_url }}">Read the story</a>
+      <a class="btn btn-primary" href="{{ '/work/white-castle-events/' | relative_url }}">Read the story</a>
     </div>
+  </div>
+  <div class="wrap">
+    <ol class="htimeline s-timeline fade-up" aria-label="How White Castle Events grew">
+      <li><span class="ht-dot" aria-hidden="true"></span><strong>Start scrappy</strong><span>Marketplace and social to prove demand.</span></li>
+      <li><span class="ht-dot" aria-hidden="true"></span><strong>Add fuel</strong><span>Google Ads once revenue was steady.</span></li>
+      <li><span class="ht-dot" aria-hidden="true"></span><strong>Long game</strong><span>SEO for free, compounding traffic.</span></li>
+      <li><span class="ht-dot" aria-hidden="true"></span><strong>Referrals</strong><span>Rewarding word of mouth.</span></li>
+      <li><span class="ht-dot" aria-hidden="true"></span><strong>AI search</strong><span>A site AI tools can find.</span></li>
+      <li><span class="ht-dot" aria-hidden="true"></span><strong>Systems</strong><span>Workflows, contracts and tracking.</span></li>
+    </ol>
   </div>
 </section>
 
-<section class="s-section" aria-labelledby="who-title">
-  <div class="wrap s-split">
-    <h2 id="who-title">Who I work with</h2>
-    <div>
-      <p>Event and wedding pros, service businesses, and product shops ready to grow past the marketplace. Owners who are the CEO, the marketing team and the IT person all before lunch.</p>
-      <p class="s-muted">MBA and psychology degree. Agency, freelance and in-house marketing, B2B and B2C.</p>
+<section class="s-section s-tight approach-light" aria-labelledby="approach-title">
+  <div class="wrap">
+    <h2 id="approach-title" class="s-center fade-up">How we'll work together</h2>
+    <div class="steps-line" aria-hidden="true"><span></span></div>
+    <div class="steps">
+      <div class="step fade-up"><span class="n">01</span><h3>Dig in</h3><p>Your business, customers and numbers.</p></div>
+      <div class="step fade-up"><span class="n">02</span><h3>Draw the map</h3><p>What to do first, and what to skip.</p></div>
+      <div class="step fade-up"><span class="n">03</span><h3>Do the work</h3><p>Built properly, or a clear playbook.</p></div>
+      <div class="step fade-up"><span class="n">04</span><h3>Dial it in</h3><p>Measure, keep what works, fix the rest.</p></div>
     </div>
+    <div class="steps-hint" aria-hidden="true"><span>Swipe to see all four steps →</span><span class="steps-dots"><i class="is-on"></i><i></i><i></i><i></i></span></div>
   </div>
 </section>
+
+<div class="ribbon" aria-hidden="true">
+  <div class="ribbon-track">
+    <span>Plan it</span><span class="o">Build it</span><span>Grow it</span><span class="o">Repeat</span><span>Plan it</span><span class="o">Build it</span><span>Grow it</span><span class="o">Repeat</span>
+    <span>Plan it</span><span class="o">Build it</span><span>Grow it</span><span class="o">Repeat</span><span>Plan it</span><span class="o">Build it</span><span>Grow it</span><span class="o">Repeat</span>
+  </div>
+</div>
