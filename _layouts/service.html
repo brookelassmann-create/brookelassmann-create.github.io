@@ -9,54 +9,38 @@ layout: default
     <h1>{{ s.headline }}</h1>
     <p class="lede">{{ s.lede }}</p>
     <div class="hero-ctas">
-      <a class="btn btn-primary" href="{{ '/contact/' | relative_url }}?service={{ s.slug }}">Let's Get to Work</a>
-      <a class="link-arrow" href="#what-you-get">What's included <span aria-hidden="true">↓</span></a>
+      <a class="btn btn-rose" href="{{ '/contact/' | relative_url }}?service={{ s.slug }}">Book a free fit call</a>
+      <a class="s-link s-link-light" href="#what-you-get">What's included</a>
     </div>
   </div>
 </section>
 
-<section class="section">
-  <div class="wrap two-col">
-    <div><h2>Sound <em>familiar?</em></h2></div>
-    <div>
-      <ul class="symptoms">
-        {%- for x in s.symptoms %}<li class="fade-up">{{ x }}</li>{% endfor -%}
-      </ul>
-      <div class="prose" style="margin-top:48px">
-        <h2 style="margin-top:0">Why it <em>matters</em></h2>
-        {%- assign why_parts = s.why | split: ". " -%}
-        {%- assign why_first = why_parts | first -%}
-        <p class="why-lead">{{ why_first }}.</p>
-        <p>{{ s.why | remove_first: why_first | remove_first: ". " }}</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section bg-linen" id="what-you-get">
+<section class="s-section" aria-labelledby="fam-title">
   <div class="wrap">
-    <div class="section-head">
-      <h2>What I can <em>take on</em></h2>
-      <p>Every engagement is shaped around your business. Here's what's on the table, whether you need the full picture or one piece done well.</p>
+    <h2 id="fam-title" class="s-center fade-up">Sound <em>familiar?</em></h2>
+    <div class="s-quotes">
+      {%- for x in s.symptoms limit: 3 %}<p class="s-quote fade-up" style="transition-delay:{{ forloop.index0 | times: 120 }}ms">“{{ x }}”</p>{% endfor -%}
     </div>
-    <div class="deliverables">
-      {%- for d in s.deliverables %}
-      <div class="deliverable fade-up">
-        <h3>{{ d.title }}</h3>
-        <p>{{ d.text }}</p>
-      </div>
-      {%- endfor %}
+  </div>
+</section>
+
+<section class="s-section s-band" id="what-you-get" aria-labelledby="get-title">
+  <div class="wrap">
+    <h2 id="get-title" class="s-center fade-up">What I can <em>take on</em></h2>
+    <div class="s-card s-card-wide fade-up">
+      <ul class="s-list s-list-2 s-list-static">
+        {%- for d in s.deliverables %}
+        <li><div><strong>{{ d.title }}</strong><span>{{ d.text }}</span></div></li>
+        {%- endfor %}
+      </ul>
     </div>
   </div>
 </section>
 
 {%- if s.showcase %}
-<section class="section showcase-sec" aria-labelledby="showcase-title">
+<section class="s-section showcase-sec" aria-labelledby="showcase-title">
   <div class="wrap">
-    <div class="section-head">
-      <h2 id="showcase-title">{{ s.showcase.title }}</h2>
-      <p>{{ s.showcase.intro }}</p>
-    </div>
+    <h2 id="showcase-title" class="s-center">{{ s.showcase.title }}</h2>
     <div class="guide-stage">
       {%- for it in s.showcase.items %}
       <figure class="guide guide-{{ forloop.index }}">
@@ -70,12 +54,9 @@ layout: default
 {%- endif %}
 
 {%- if s.process %}
-<section class="section process-sec" aria-labelledby="process-title">
+<section class="s-section process-sec" aria-labelledby="process-title">
   <div class="wrap">
-    <div class="section-head">
-      <h2 id="process-title">How it <em>works</em></h2>
-      <p>{% if s.process_intro %}{{ s.process_intro }}{% else %}Five steps from first look to steady results. You'll always know where we are and what comes next.{% endif %}</p>
-    </div>
+    <h2 id="process-title" class="s-center">How it <em>works</em></h2>
     <ol class="process" style="--n:{{ s.process.size }}">
       {%- for st in s.process %}
       <li class="pstep fade-up" style="transition-delay:{{ forloop.index0 | times: 120 }}ms">
@@ -90,13 +71,10 @@ layout: default
 </section>
 {%- endif %}
 
-{%- if s.why_me %}
-<section class="section on-emerald whyme-band" aria-labelledby="whyme-title">
+<section class="s-section s-maroon whyme-band" aria-labelledby="whyme-title">
   <div class="wrap">
-    <div class="section-head">
-      <h2 id="whyme-title">{{ s.why_me.title }}</h2>
-      <p>{{ s.why_me.intro }}</p>
-    </div>
+    <h2 id="whyme-title" class="s-center">{% if s.why_me %}{{ s.why_me.title }}{% else %}Why <em>me</em> for this{% endif %}</h2>
+    {%- if s.why_me %}
     <div class="whyme-grid">
       {%- for w in s.why_me.items %}
       <div class="whyme-card fade-up">
@@ -106,31 +84,19 @@ layout: default
       </div>
       {%- endfor %}
     </div>
-    <div class="whyme-foot">
+    {%- else %}
+    <p class="s-center s-sub">{{ s.proof }}</p>
+    {%- endif %}
+    <div class="s-center s-fit">
       <p><strong>A great fit for:</strong> {{ s.best_for }}</p>
-      <a class="btn btn-rose" href="{{ '/services/' | relative_url }}#packages">Find my starting point</a>
+      <a class="btn btn-rose" href="{{ '/contact/' | relative_url }}?service={{ s.slug }}">Book a free fit call</a>
     </div>
   </div>
 </section>
-{%- else %}
-<section class="section">
-  <div class="wrap two-col">
-    <div><h2>Why <em>me</em> for this</h2></div>
-    <div>
-      <div class="callout callout-green fade-up">
-        <h3>Not theory. Practice.</h3>
-        <p>{{ s.proof }}</p>
-      </div>
-      <p style="margin-top:32px"><strong>A great fit for:</strong> {{ s.best_for }}</p>
-      <p>Not sure this is the piece you need? Most clients start with a <a href="{{ '/services/' | relative_url }}#packages">Working Session or Business Audit</a> so we can find out together.</p>
-    </div>
-  </div>
-</section>
-{%- endif %}
 
-<section class="section bg-linen">
-  <div class="wrap two-col">
-    <div><h2>Questions, <em>answered</em></h2></div>
+<section class="s-section" aria-labelledby="faq-title">
+  <div class="wrap s-split">
+    <h2 id="faq-title">Questions, <em>answered</em></h2>
     <div class="faq">
       {%- for f in s.faq %}
       <details>
@@ -138,18 +104,6 @@ layout: default
         <div class="answer"><p>{{ f.a }}</p></div>
       </details>
       {%- endfor %}
-    </div>
-  </div>
-</section>
-
-<section class="section-tight">
-  <div class="wrap">
-    <p class="eyebrow">Pairs well with</p>
-    <div class="related">
-      {%- for slug in s.related -%}
-      {%- assign r = site.data.services | where: "slug", slug | first -%}
-      <a href="{{ '/services/' | append: r.slug | append: '/' | relative_url }}"><span class="k">{% if r.category == 'strategy' %}Strategy{% else %}Implementation{% endif %}</span><span class="t">{{ r.name }}</span></a>
-      {%- endfor -%}
     </div>
   </div>
 </section>
