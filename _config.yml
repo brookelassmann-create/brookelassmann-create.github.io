@@ -32,6 +32,9 @@ booking_url: ""
 # Google Apps Script web app URL that receives the inquiry form.
 # See apps-script/README.md for the 5-minute setup.
 form_endpoint: ""
+# Free Google tools (fill in after setup, see MAINTENANCE.md)
+google_analytics_id: ""        # e.g. "G-XXXXXXXXXX" from Google Analytics 4
+google_site_verification: ""   # the content="..." code from Google Search Console (HTML tag method)
 
 social:
   instagram: ""      # full URL

@@ -10,7 +10,7 @@ breadcrumbs:
 ---
 {%- assign strategy = site.data.services | where: "category", "strategy" -%}
 {%- assign impl = site.data.services | where: "category", "implementation" -%}
-<section class="page-hero">
+<section class="page-hero page-hero-ivory">
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">Home</a><span aria-hidden="true">/</span><span>Services</span></nav>
     <p class="eyebrow">Services</p>
@@ -19,35 +19,79 @@ breadcrumbs:
   </div>
 </section>
 
-<section class="section">
+<section class="start-strip" aria-labelledby="start-title">
   <div class="wrap">
-    <div class="ledger">
-      <div class="ledger-col">
-        <p class="eyebrow">01 · The thinking</p>
-        <h2 style="font-size:clamp(30px,3.4vw,44px)">Strategy &amp; <em>Consulting</em></h2>
-        <p style="color:var(--muted)">Clarity before you spend. I diagnose what's holding growth back and build the plan to fix it.</p>
-        <ul class="ledger-list">
-          {%- for s in strategy %}
-          <li><a href="{{ '/services/' | append: s.slug | append: '/' | relative_url }}"><span class="name">{{ s.name }}</span><span class="arrow" aria-hidden="true">→</span><span class="desc">{{ s.index_line }}</span></a></li>
-          {%- endfor %}
-        </ul>
-        <p style="margin-top:24px;color:var(--muted);font-size:15px">Includes marketing audits, business growth strategy, consumer behavior and customer journey strategy, lead generation and customer acquisition, competitive analysis and business process optimization.</p>
-      </div>
-      <div class="ledger-col">
-        <p class="eyebrow">02 · The doing</p>
-        <h2 style="font-size:clamp(30px,3.4vw,44px)">Implementation &amp; <em>Digital Solutions</em></h2>
-        <p style="color:var(--muted)">Hands-on execution. The campaigns, systems and sites that turn the plan into revenue.</p>
-        <ul class="ledger-list">
-          {%- for s in impl %}
-          <li><a href="{{ '/services/' | append: s.slug | append: '/' | relative_url }}"><span class="name">{{ s.name }}</span><span class="arrow" aria-hidden="true">→</span><span class="desc">{{ s.index_line }}</span></a></li>
-          {%- endfor %}
-        </ul>
-      </div>
+    <div class="start-head">
+      <h2 id="start-title">You don't need <em>all of this.</em></h2>
+      <p>Think of what's below as a menu, not a checklist. Every project starts with a conversation, and we build a package around your goals, your budget and where you are right now.</p>
+    </div>
+    <ol class="start-steps">
+      <li><span class="ss-n">1</span><div><h3>Free fit call</h3><p>30 minutes to talk through your business, your goals and what's getting in the way.</p></div></li>
+      <li><span class="ss-n">2</span><div><h3>Your custom plan</h3><p>I recommend only what will move the needle, in a clear proposal with the price, deliverables and timeline.</p></div></li>
+      <li><span class="ss-n">3</span><div><h3>Start small, then grow</h3><p>Begin with one focused step. Add more only when the last one has paid off.</p></div></li>
+    </ol>
+    <div class="start-actions"><a class="btn btn-primary" href="{{ '/contact/' | relative_url }}">Book my free fit call</a><a class="link-arrow" href="#quiz">Not sure where to start? Take the quiz <span aria-hidden="true">↓</span></a></div>
+  </div>
+</section>
+
+{% include quiz.html %}
+
+<section class="section on-rose svc-think" aria-labelledby="think-title">
+  <div class="wrap svc-split">
+    <div class="svc-intro">
+      <p class="svc-step">01 · The thinking</p>
+      <h2 id="think-title">Figure out <em>what to do.</em></h2>
+      <p>Clarity before you spend. I dig into your business, your customers and your numbers, then hand you a plan you can act on.</p>
+      <p class="svc-when"><strong>Start here if</strong> you're not sure where your time and money should go next.</p>
+    </div>
+    <div class="think-cards">
+      {%- for s in strategy %}
+      <a class="think-card fade-up" href="{{ '/services/' | append: s.slug | append: '/' | relative_url }}">
+        <span class="tc-q">“{{ s.hook }}”</span>
+        <span class="tc-n">{{ s.name }}</span>
+        <span class="tc-d">{{ s.index_line }}</span>
+        <span class="tc-tags">{% for d in s.deliverables limit:4 %}<span>{{ d.title }}</span>{% endfor %}</span>
+        <span class="tc-go">Learn more <span aria-hidden="true">→</span></span>
+      </a>
+      {%- endfor %}
     </div>
   </div>
 </section>
 
-<section class="section-tight" style="padding-top:0">
+<div class="svc-bridge" aria-hidden="true"><span>Plan it</span><span class="ar">↓</span><span>Build it</span></div>
+
+<section class="section on-emerald svc-do" aria-labelledby="do-title">
+  <div class="wrap">
+    <div class="svc-intro svc-intro-wide">
+      <div>
+        <p class="svc-step">02 · The doing</p>
+        <h2 id="do-title">Then get it <em>built.</em></h2>
+      </div>
+      <div>
+        <p>Hands-on work, done properly the first time. Hire me for the project that's been sitting on your list, or to carry out the plan we made together.</p>
+        <p class="svc-when"><strong>Start here if</strong> you already know what you need and want it off your plate.</p>
+      </div>
+    </div>
+    <div class="do-cards">
+      {%- for s in impl %}
+      <a class="do-card fade-up" href="{{ '/services/' | append: s.slug | append: '/' | relative_url }}">
+        <span class="dc-no">0{{ forloop.index }}</span>
+        <span class="dc-n">{{ s.short_name }}</span>
+        <span class="dc-d">{{ s.index_line }}</span>
+        <ul class="dc-list">{% for d in s.deliverables limit:3 %}<li>{{ d.title }}</li>{% endfor %}</ul>
+        <span class="dc-go">See the details <span aria-hidden="true">→</span></span>
+      </a>
+      {%- endfor %}
+      <a class="do-card do-card-cta fade-up" href="{{ '/contact/' | relative_url }}">
+        <span class="dc-n">Not sure which?</span>
+        <span class="dc-d">Tell me what's going on and I'll point you to the right starting place.</span>
+        <span class="dc-go">Start an inquiry <span aria-hidden="true">→</span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section-tight">
   <div class="wrap">
 {% include instead.html %}
   </div>

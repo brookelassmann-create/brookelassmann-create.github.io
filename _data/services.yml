@@ -5,6 +5,7 @@
 # ─────────────────────────────────────────────────────────────
 
 - slug: branding
+  hook: "I want to look more professional and cohesive, but I don't have time to figure it out."
   category: strategy
   name: "Branding & Brand Positioning"
   short_name: "Branding"
@@ -14,10 +15,20 @@
   lede: "A brand isn't your logo. It's the reason someone picks you when three businesses offer the same thing. I help you find that reason, sharpen it, and make it show up everywhere a customer meets you."
   index_line: "Positioning, messaging and identity that make the right customers pick you."
   symptoms:
-    - "We compete on price because we can't explain why we're better."
+    - "I want to look more professional and cohesive, but I don't have time to figure it out."
     - "Our website, Instagram and proposals all sound like different companies."
-    - "I know we're good. I just can't say it in one sentence."
+    - "I want my brand to feel established and polished."
     - "We've outgrown the brand we made ourselves at the kitchen table."
+  showcase:
+    title: "Two of many <em>brand guides I've built</em>"
+    intro: "Every brand I build comes with a guide like this: logos, colors, fonts and the feel of the brand on one page, so everything you put out looks like it came from the same company."
+    items:
+      - image: /assets/img/work/brand-guide-white-castle.jpg
+        name: "White Castle Events"
+        note: "My own event rental company. Soft, playful and premium."
+      - image: /assets/img/work/brand-guide-flowline.jpg
+        name: "Flowline Direct"
+        note: "Backflow and fire protection parts. Strong, technical and trustworthy."
   why: "People decide fast and justify later. Psychology calls it the halo effect: a clear, confident first impression makes everything after it feel more trustworthy, including your price. A well-positioned brand doesn't just look nicer. It shortens the sales conversation, attracts better-fit clients and lets you charge what you're worth."
   deliverables:
     - title: "Positioning strategy"
@@ -32,16 +43,44 @@
       text: "Logo, color, type and imagery guidance that matches your positioning, not just current trends."
     - title: "Brand guidelines"
       text: "A practical, easy-to-use guide so everything you or a contractor makes stays on brand."
+  process:
+    - title: "Discovery"
+      text: "We talk through your business, your goals, your customers and what makes you different."
+    - title: "Research"
+      text: "I study your audience and competitors to find the position you can own."
+    - title: "Positioning & messaging"
+      text: "We define who you're for, what you stand for and how you sound."
+    - title: "Visual identity"
+      text: "I design your logo, colors, fonts and imagery to express that strategy."
+    - title: "Brand guide & rollout"
+      text: "You get a complete brand guide, and we apply it across your website, social and client materials."
+  why_me:
+    title: "Why work with me on <em>your brand</em>"
+    intro: "Strategy and design from someone who's built brands from scratch, including her own."
+    items:
+      - label: "Hands-on"
+        title: "I built my own"
+        text: "I built the White Castle Events brand from scratch, from the name and voice to the look clients see on every proposal."
+      - label: "The psychology"
+        title: "Why people choose"
+        text: "I build positioning around how customers actually decide, so your brand makes choosing you easy."
+      - label: "Launches"
+        title: "Three new businesses"
+        text: "I've helped three new businesses get off the ground with branding and business planning."
+      - label: "The deliverable"
+        title: "A guide you'll use"
+        text: "Every brand comes with a clear brand guide, so everything you put out stays consistent."
   proof: "I built White Castle Events' brand myself, from name to website to contracts, That's where I learned how much a clear brand changes what customers are willing to pay."
   best_for: "New businesses, rebrands, and owners who feel their business has outgrown how it looks and sounds."
   faq:
     - q: "What's the difference between branding and a logo?"
       a: "A logo is one piece of your brand. Branding is the strategy behind it: who you're for, what makes you different, how you sound and what people should feel when they deal with you. I start with the strategy, then make sure the visuals express it."
     - q: "Do you design logos?"
-      a: "Visual identity is part of the branding process, guided by the strategy we build together. If your project needs specialized work like custom illustration, I'll tell you up front and help you find the right person."
+      a: "Yes. I design logos as part of a complete visual identity, built on the brand strategy we create together, so your logo, colors and fonts all work as one system. You'll get a brand guide like the ones above, so everything stays consistent."
   related: [strategy-consulting, websites, social-media]
 
 - slug: strategy-consulting
+  hook: "We're busy, but somehow not more profitable."
   category: strategy
   name: "Marketing & Growth Strategy"
   short_name: "Growth Strategy"
@@ -55,6 +94,7 @@
     - "Leads come in waves. I want something steadier."
     - "Competitors with worse service are winning the work."
     - "We're busy, but somehow not more profitable."
+    - "I'm scared to charge more, even though we should."
   why: "Marketing, sales and operations are one system. If the ads work but the follow-up is slow, you lose the sale. If the sale closes but delivery is chaos, you lose the referral. I look at the whole chain, because that's where growth hides."
   deliverables:
     - title: "Marketing audit"
@@ -67,8 +107,38 @@
       text: "The right mix of search, social, referrals and partnerships for your business and budget."
     - title: "Competitive analysis"
       text: "Where competitors are strong, where they're lazy, and the gap you can own."
+    - title: "Pricing and profitability"
+      text: "A look at what you charge, what each job really costs you and how to raise prices with confidence, without losing the clients you want."
     - title: "Business process optimization"
       text: "Streamlined handoffs, fewer manual steps and systems that let you grow without working twice as hard."
+  process_intro: "Think of it as hiring a strategist to look at your business from the outside. I find what's holding growth back, from your pricing and marketing to how you follow up with leads, then hand you a clear plan for what to do next."
+  process:
+    - title: "Discovery"
+      text: "We talk through your goals, your numbers and what's frustrating you, so I understand the business behind the marketing."
+    - title: "Audit"
+      text: "I review your marketing, website, reviews, pricing, sales process and competitors to see what's working and what's leaking money."
+    - title: "Strategy & roadmap"
+      text: "You get a prioritized 90-day plan: what to start, what to fix and what to stop, all tied to revenue."
+    - title: "Walkthrough"
+      text: "We go through the plan together, so you know why each step matters and what it should do for your business."
+    - title: "Support"
+      text: "Run with it yourself with check-ins from me, or hire me to build it. Either way, you're not left guessing."
+  why_me:
+    title: "Four ways I look at <em>your business</em>"
+    intro: "Most consultants come at growth from one angle. I bring four, and the plan is better for it."
+    items:
+      - label: "The business training"
+        title: "An MBA"
+        text: "So the plan holds up on paper: pricing, margins, priorities and the numbers behind every recommendation."
+      - label: "The psychology"
+        title: "Why people buy"
+        text: "A psychology background means I start with how your customers actually make decisions, then build the plan around it."
+      - label: "The day job"
+        title: "Marketing, every day"
+        text: "I work full time in marketing at a software company, where every campaign has to prove it's worth the spend."
+      - label: "The owner's view"
+        title: "I've built one"
+        text: "I grew White Castle Events from a Facebook Marketplace listing into a six-figure company, alongside that full-time job."
   proof: "My MBA taught me the frameworks. Building White Castle Events from a Facebook Marketplace listing into a six-figure company taught me which ones actually matter."
   best_for: "Owners who want a clear plan before spending more, and teams who need an outside perspective to break a plateau."
   faq:
@@ -79,13 +149,14 @@
   related: [branding, google-ads, honeybook-crm]
 
 - slug: google-ads
+  hook: "I need more bookings, but I don't know how to run ads or prove they're worth it."
   category: implementation
-  name: "Digital Advertising: Google Ads & Meta Ads"
+  name: "Advertising: Google Ads & Beyond"
   short_name: "Google & Meta Ads"
   seo_title: "Google Ads & Meta Ads Management for Small Businesses | Lassmann & Co"
   description: "Google Ads and Meta Ads campaign strategy, setup, conversion tracking and ongoing optimization for small businesses. Built by a consultant who grew her own business with Google Ads."
-  headline: "Ads that pay <em>for themselves.</em> That's the whole job."
-  lede: "Paid ads are the fastest way to get in front of people who are ready to buy, and the fastest way to burn money if they're set up wrong. I build campaigns around one question: is this bringing in more than it costs?"
+  headline: "Every click tracked. <em>Every dollar accounted for.</em>"
+  lede: "Ads only pay for themselves if you can see what they bring in. I start with conversion tracking, so every call, form and booking is tied back to the ad that earned it. Then I build and adjust campaigns around one question: is this bringing in more than it costs?"
   index_line: "Google Ads and Meta Ads, from launch and tracking to ongoing optimization."
   symptoms:
     - "We tried Google Ads once. It spent the money and nothing happened."
@@ -106,7 +177,23 @@
       text: "Ongoing testing, bid and budget adjustments, negative keywords and plain-English reporting on cost per lead and return."
     - title: "Account audits"
       text: "Already running ads? I'll find the wasted spend and the missed opportunities."
-  proof: "Google Ads was the first real investment I made in White Castle Events once revenue was steady. It paid for itself quickly."
+  why_me:
+    title: "Why work with me on <em>your ads</em>"
+    intro: "Ads are my first specialty, and I'm in the platform every day."
+    items:
+      - label: "The specialty"
+        title: "My first and main focus"
+        text: "Google Ads was my first specialty in marketing, and it's still my main one."
+      - label: "The range"
+        title: "$500 to $150k a month"
+        text: "I've managed ad budgets from $500 a month to $150,000 a month."
+      - label: "The method"
+        title: "Tracking comes first"
+        text: "Conversion tracking is set up before we scale, so you can see which ads bring in business."
+      - label: "Hands-on"
+        title: "Tested with my own money"
+        text: "Google Ads was the first real investment I made in White Castle Events once revenue was steady, and it paid for itself quickly."
+  proof: "Google Ads was my first specialty in marketing, and it's still my main one. I'm in the platform every day, and I've managed budgets from $500 a month to $150,000 a month. It was also the first real investment I made in White Castle Events once revenue was steady, and it paid for itself quickly."
   best_for: "Service businesses with a clear offer and the capacity to take on more customers."
   faq:
     - q: "How much should I spend on ads?"
@@ -114,8 +201,20 @@
     - q: "Who owns the ad accounts?"
       a: "You do. Campaigns run in accounts in your business's name, and I'm added as a manager."
   related: [websites, strategy-consulting, honeybook-crm]
+  process:
+    - title: "Audit"
+      text: "I review your services and offers, your website, your booking process, and any Google Ads or Meta and Instagram ad accounts you've run before."
+    - title: "Research & strategy"
+      text: "I dig into your market, competitors and search terms, then build the plan: where to advertise, who to reach and what to say."
+    - title: "Conversion tracking"
+      text: "I set up tracking for calls, forms and bookings, so we can see exactly which ads bring in business and which ones just spend."
+    - title: "Management & optimization"
+      text: "I launch and manage your campaigns, adjusting keywords, ads, audiences and budgets based on what the numbers show."
+    - title: "Consultation & reporting"
+      text: "We review what's working and what isn't, in plain English, and decide together what to do next."
 
 - slug: websites
+  hook: "People visit our website, then disappear."
   category: implementation
   name: "Website Design & Development"
   short_name: "Websites & SEO"
@@ -128,7 +227,7 @@
     - "People visit but don't reach out."
     - "I'm embarrassed to send people to our website."
     - "We don't show up on Google, even for our own services."
-    - "Updating the site requires an email and a three-week wait."
+    - "I can't get it to look professional, and I don't know what to include."
   why: "Visitors decide in seconds whether you're credible. Then they look for three things: do you do what I need, can I trust you, and what do I do next? A site that answers all three clearly converts more of the traffic you already have, which makes every other marketing dollar work harder."
   deliverables:
     - title: "Website creation"
@@ -143,6 +242,33 @@
       text: "Keyword research, on-page SEO, local SEO, structured data and content that helps you rank."
     - title: "AI search readiness"
       text: "Content structured so tools like ChatGPT, Google AI Overviews and Perplexity can understand and recommend you."
+  why_me:
+    title: "What I bring to <em>your website</em>"
+    intro: "Looking good is the starting point. Here's what goes into a site that actually brings in business."
+    items:
+      - label: "Hands-on"
+        title: "I've built my own"
+        text: "I designed and built the White Castle Events website myself, then kept improving it for Google and AI search as the business grew. You're also looking at my work right now."
+      - label: "The psychology"
+        title: "Built for how people decide"
+        text: "I lay out every page around how visitors scan, hesitate and decide, so they know what you do, why to trust you and what to do next."
+      - label: "Search"
+        title: "SEO from day one"
+        text: "Search is built into the structure and the words from the start, not bolted on after launch."
+      - label: "The full picture"
+        title: "Connected to the rest"
+        text: "Your site works with your ads, your CRM and your booking process, so a visitor turns into an inquiry instead of slipping through the cracks."
+  process:
+    - title: "Discovery"
+      text: "We talk through your goals, your customers and what your site needs to do for the business."
+    - title: "Plan"
+      text: "I map the pages, the content and the path a visitor takes to become an inquiry."
+    - title: "Design"
+      text: "Your brand, applied to a layout built around how people scan and decide."
+    - title: "Build & SEO"
+      text: "I build the site with search and AI visibility built into the structure and the words."
+    - title: "Launch & refine"
+      text: "We launch, connect your forms and tracking, and fine-tune based on real visitor behavior."
   proof: "I built the White Castle Events website myself, then optimized it for Google and for AI search. You're also looking at my work right now."
   best_for: "Businesses launching, rebranding, or tired of a site that looks fine and does nothing."
   faq:
@@ -153,6 +279,7 @@
   related: [branding, google-ads, ai-automation]
 
 - slug: honeybook-crm
+  hook: "Half my week is chasing payments and follow-ups."
   category: implementation
   name: "HoneyBook & CRM Optimization"
   short_name: "HoneyBook & CRM"
@@ -165,7 +292,7 @@
     - "Leads slip through the cracks because I can't respond fast enough."
     - "I'm still copying details from emails into contracts by hand."
     - "Half my week is reminders: payments, forms, follow-ups."
-    - "We pay for HoneyBook and use it like an invoicing app."
+    - "We pay for HoneyBook, but we only use it to invoice. I don't know what else it can do."
   why: "Speed wins bookings. The business that responds first, with a polished proposal and an easy way to say yes, usually gets the client. Automation gives you that speed without living in your inbox, and a smooth experience after the sale is what earns referrals and repeat business."
   deliverables:
     - title: "Complete HoneyBook setup"
@@ -180,6 +307,33 @@
       text: "Every touchpoint mapped and polished, so clients feel taken care of from first inquiry to final thank-you."
     - title: "Business process automation"
       text: "Connecting HoneyBook to your calendar, email and other tools so information only gets entered once."
+  process:
+    - title: "Review"
+      text: "I look at how you sell today: your inquiry form, proposals, contracts, payments and follow-ups."
+    - title: "Map the journey"
+      text: "We map your ideal client experience, from first inquiry to final payment and review request."
+    - title: "Build"
+      text: "I set up your templates, forms, contracts, invoices and branding inside HoneyBook."
+    - title: "Automate"
+      text: "I build workflows for replies, reminders and follow-ups, so nothing depends on your memory."
+    - title: "Train & refine"
+      text: "I walk you through everything, then fine-tune once real clients start moving through it."
+  why_me:
+    title: "Why I'm the right fit for <em>your HoneyBook</em>"
+    intro: "I'm not a HoneyBook theorist. I run a business on it every day."
+    items:
+      - label: "Hands-on"
+        title: "I run my business on it"
+        text: "I built White Castle Events' entire HoneyBook system myself: workflows, contracts, invoices and branding."
+      - label: "The proof"
+        title: "Nearly 4 in 5 book"
+        text: "In 2026, nearly 4 in 5 White Castle Events clients who received a proposal booked."
+      - label: "The psychology"
+        title: "Designed to get a yes"
+        text: "Proposals, emails and timing built around how clients decide, so saying yes feels easy."
+      - label: "The full picture"
+        title: "Connected to the rest"
+        text: "Your CRM works with your website, ads and finances, so every lead is tracked from first click to final payment."
   proof: "I built White Castle Events' entire HoneyBook system myself: workflows, contracts, invoices and branding. In 2026, nearly 4 in 5 clients who received a proposal booked."
   best_for: "Event pros, creatives, coaches and service businesses who sell with proposals and contracts."
   faq:
@@ -190,6 +344,7 @@
   related: [ai-automation, strategy-consulting, websites]
 
 - slug: ai-automation
+  hook: "Sunday nights are for spreadsheets."
   category: implementation
   name: "AI & Business Automation"
   short_name: "AI & Automation"
@@ -217,6 +372,33 @@
       text: "Structuring your website and content so answer engines and generative AI tools can find, understand and recommend you."
     - title: "Efficiency audit"
       text: "A review of where your time goes, with a prioritized list of what to automate first for the biggest return."
+  process:
+    - title: "Efficiency audit"
+      text: "We look at where your hours go each week and spot the tasks that are repetitive, rule-based and draining."
+    - title: "Prioritize"
+      text: "I rank them by time saved and ease, so we start with the quick wins."
+    - title: "Build"
+      text: "I set up the tools, automations and AI workflows, with clear guidelines for using AI safely."
+    - title: "Train"
+      text: "I show you and your team how to use everything, in plain English."
+    - title: "Measure & expand"
+      text: "We check what's saving time, fix what isn't and add the next system."
+  why_me:
+    title: "Why work with me on <em>automation</em>"
+    intro: "Practical systems from someone who uses them to run a business, not a sales pitch for software."
+    items:
+      - label: "Hands-on"
+        title: "I automate my own business"
+        text: "I built the financial tracking and analytics system for White Castle Events, turning hours of manual bookkeeping into a dashboard that updates itself."
+      - label: "The day job"
+        title: "Tech is my daily world"
+        text: "I work full time in marketing at a software company, so I'm at home with tools and how they fit together."
+      - label: "Practical"
+        title: "Useful over flashy"
+        text: "I recommend automations that save real hours, using tools you already pay for wherever possible."
+      - label: "Search"
+        title: "Found by AI"
+        text: "I optimized White Castle Events for AI search, so tools like ChatGPT and Google's AI Overviews can understand and recommend it."
   proof: "The automation that saves me the most time isn't flashy. It's the financial tracking and analytics system I built for White Castle Events, which turned hours of manual bookkeeping into a dashboard that updates itself."
   best_for: "Owners buried in admin, and businesses that want to use AI responsibly without becoming a tech company."
   faq:
@@ -227,6 +409,7 @@
   related: [honeybook-crm, websites, strategy-consulting]
 
 - slug: social-media
+  hook: "We post. Nobody books."
   category: implementation
   name: "Social Media Optimization"
   short_name: "Social Media"
@@ -254,6 +437,33 @@
       text: "Templates and guidelines that keep your feed recognizable and on brand."
     - title: "Organic growth strategy"
       text: "Engagement, partnerships and community tactics that grow the right audience without paid ads."
+  process:
+    - title: "Audit"
+      text: "I review your profiles, content and results, plus what's working for competitors."
+    - title: "Optimize"
+      text: "I tune your bios, highlights, links and visuals, so people know what you do and how to book."
+    - title: "Strategy"
+      text: "You get content pillars, post ideas and a realistic posting rhythm you can keep up with."
+    - title: "Set up"
+      text: "I give you templates and guidelines, so everything looks and sounds like you."
+    - title: "Review"
+      text: "We look at what's bringing in inquiries, not just likes, and adjust."
+  why_me:
+    title: "Why work with me on <em>social</em>"
+    intro: "Followers are easy to chase. I focus on the people who become customers."
+    items:
+      - label: "Hands-on"
+        title: "Built from organic"
+        text: "White Castle Events started with nothing but organic social and a Facebook Marketplace listing."
+      - label: "The psychology"
+        title: "Why people stop scrolling"
+        text: "I build content around what makes people trust a business enough to reach out."
+      - label: "Strategy"
+        title: "Tied to bookings"
+        text: "Every post has a job, and that job is moving people closer to booking."
+      - label: "The full picture"
+        title: "Part of the plan"
+        text: "Your social works with your brand, website and ads, so the experience feels the same everywhere."
   proof: "White Castle Events started with nothing but organic social and a Facebook Marketplace listing. That's where I learned what makes a stranger stop scrolling and start a conversation."
   best_for: "Local and service businesses whose customers check Instagram or Facebook before they reach out."
   faq:

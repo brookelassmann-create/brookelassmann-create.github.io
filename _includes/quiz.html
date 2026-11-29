@@ -1,0 +1,76 @@
+<section class="quiz-sec" id="quiz" aria-labelledby="quiz-title">
+  <div class="wrap">
+    <div class="quiz" data-quiz>
+      <div class="quiz-intro">
+        <p class="quiz-k">30-second quiz</p>
+        <h2 id="quiz-title">Where should <em>I start?</em></h2>
+        <p>Answer three quick questions and I'll point you to the best first step for your business.</p>
+        <div class="quiz-progress" aria-hidden="true"><span></span><span></span><span></span></div>
+      </div>
+      <div class="quiz-body">
+        <fieldset class="quiz-q is-active" data-q="1">
+          <legend>What's frustrating you most right now?</legend>
+          <div class="quiz-opts">
+            <button type="button" data-v="branding">We look homemade, or we can't explain why we're better</button>
+            <button type="button" data-v="google-ads">We need more leads and inquiries</button>
+            <button type="button" data-v="websites">People visit our website, then disappear</button>
+            <button type="button" data-v="honeybook-crm">Chasing follow-ups, contracts and payments</button>
+            <button type="button" data-v="ai-automation">Spreadsheets and repetitive admin</button>
+            <button type="button" data-v="social-media">Our social media isn't bringing in customers</button>
+            <button type="button" data-v="strategy-consulting">We're busy, but not growing or profitable</button>
+            <button type="button" data-v="everything" class="opt-wide">Honestly? A bit of everything. I'm not a "business person" and need help with it all</button>
+          </div>
+        </fieldset>
+        <fieldset class="quiz-q" data-q="2">
+          <legend>How do you like to work?</legend>
+          <div class="quiz-opts">
+            <button type="button" data-v="session">Tell me what to do, and I'll handle it</button>
+            <button type="button" data-v="audit">Look at everything and give me a full plan</button>
+            <button type="button" data-v="build">Just do it for me</button>
+            <button type="button" data-v="partner">I want an ongoing partner</button>
+          </div>
+        </fieldset>
+        <fieldset class="quiz-q" data-q="3">
+          <legend>Where is your business today?</legend>
+          <div class="quiz-opts">
+            <button type="button" data-v="new">Just getting started</button>
+            <button type="button" data-v="growing">Growing, but it's getting messy</button>
+            <button type="button" data-v="established">Established and ready for the next level</button>
+          </div>
+        </fieldset>
+        <div class="quiz-result" aria-live="polite" hidden>
+          <p class="quiz-k">My recommendation</p>
+          <h3 class="qr-title"></h3>
+          <p class="qr-text"></p>
+          <p class="qr-pkg"></p>
+          <div class="qr-actions">
+            <a class="btn btn-primary" href="{{ '/contact/' | relative_url }}">Book my free fit call</a>
+            <a class="link-arrow qr-link" href="#">Learn about this service <span aria-hidden="true">→</span></a>
+          </div>
+          <button type="button" class="quiz-restart">Start over</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<script type="application/json" id="quiz-data">{
+  "services": { {%- for s in site.data.services -%}"{{ s.slug }}": {"name": {{ s.name | jsonify }}, "line": {{ s.index_line | jsonify }}, "url": {{ '/services/' | append: s.slug | append: '/' | relative_url | jsonify }}}{% unless forloop.last %},{% endunless %}{%- endfor -%} },
+  "packages": {
+    "session": {"name": "The Working Session", "text": "A focused 90-minute strategy session and a written action plan you can run with yourself."},
+    "audit": {"name": "The Business Audit", "text": "A deep dive into your brand, marketing, systems and operations, with a prioritized 90-day roadmap."},
+    "build": {"name": "a Signature Build", "text": "A fixed-scope project with a clear finish line, done properly the first time."},
+    "partner": {"name": "a Partnership", "text": "Ongoing monthly support that grows with you, from advice to a true right hand."}
+  },
+  "stage": {
+    "new": "Since you're just getting started, we'll focus on the foundations that make everything else easier.",
+    "growing": "Since things are getting busy, we'll focus on what saves you time and keeps growth from turning into chaos.",
+    "established": "Since you're established, we'll focus on the changes that make the biggest difference to revenue."
+  },
+  "everything": {
+    "name": "The All-in-One Plan",
+    "text": "You don't have to be a \"business person.\" That's my job. We'll start with a Business Audit to find what matters most, then I'll take care of the pieces in the right order: brand, website, client systems and marketing.",
+    "pkg": "Start with The Business Audit, then a Right Hand partnership.",
+    "pkgText": "One plan and one partner for everything, built as a bundle around your goals, so you're never juggling separate projects."
+  },
+  "packagesUrl": {{ '/services/' | relative_url | append: '#packages' | jsonify }}
+}</script>

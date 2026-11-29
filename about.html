@@ -19,11 +19,8 @@ breadcrumbs:
 
 <section class="section">
   <div class="wrap split split-about">
-    <div class="portrait fade-up" role="img" aria-label="Portrait of Brooke Lassmann">
-      {%- comment -%} To add your photo: upload it to assets/img/brooke.jpg and uncomment the next line. {%- endcomment -%}
-      {%- comment -%}<img src="{{ '/assets/img/brooke.jpg' | relative_url }}" alt="Brooke Lassmann, founder of Lassmann & Co">{%- endcomment -%}
-      <span class="mono">B<span style="color:var(--ivory)">L</span></span>
-      <span class="note">New headshots coming soon</span>
+    <div class="portrait portrait-photo fade-up">
+      <img src="{{ '/assets/img/brooke.jpg' | relative_url }}" alt="Brooke Lassmann, founder of Lassmann & Co" width="1000" height="991">
     </div>
     <div class="prose">
       <p class="statement" style="font-size:clamp(28px,3.2vw,42px);margin-bottom:32px">I know what it takes to build a business while life keeps happening around it. <em>That's the perspective I bring to yours.</em></p>
@@ -55,7 +52,25 @@ breadcrumbs:
   </div>
 </section>
 
-<section class="section">
+<section class="section" id="why" aria-labelledby="why-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="why-title">Why owners <em>work with me</em></h2>
+      <p>No buzzwords and no templates, just the things I believe and the way I work because of them.</p>
+    </div>
+    <ol class="manifesto manifesto-grid">
+      <li class="fade-up"><h3>I start with why people buy.</h3><p>Anyone can run an ad. My background in psychology and neuroscience means I start with what motivates your customers, then build marketing that speaks to it.</p></li>
+      <li class="fade-up"><h3>I spend your money the way I'd spend mine.</h3><p>Every dollar I recommend you spend, I ask whether I'd spend it in my own business. Your budget deserves that kind of care.</p></li>
+      <li class="fade-up"><h3>I don't disappear after the plan.</h3><p>Strategy and execution live under one roof, so nothing gets lost in translation between the person who planned it and the person who builds it.</p></li>
+      <li class="fade-up"><h3>I connect marketing to revenue and operations.</h3><p>More leads don't help if follow-up is slow or delivery is chaos. I look at the whole system, from first click to final invoice.</p></li>
+      <li class="fade-up"><h3>I automate the busywork.</h3><p>If a task is repetitive and rule-based, it probably shouldn't be eating your evenings. I find those hours and give them back.</p></li>
+      <li class="fade-up"><h3>I build for your business, not from a template.</h3><p>Your market, your customers and your goals are specific. Your strategy should be too.</p></li>
+      <li class="fade-up"><h3>I've been in your shoes.</h3><p>I built a six-figure event company and two online shops alongside a full-time career. My advice comes from real experience, late nights included.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section bg-linen">
   <div class="wrap two-col">
     <div><h2>What you can <em>expect</em></h2></div>
     <ol class="manifesto" style="counter-reset:m">

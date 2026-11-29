@@ -161,10 +161,140 @@
 
   var line = document.querySelector('.steps-line');
   if (line) {
-    var steps = document.querySelectorAll('.on-emerald .step');
+    var steps = document.querySelectorAll('.steps .step');
     onView([line], function () {
       line.classList.add('is-in');
       steps.forEach(function (s, i) { setTimeout(function () { s.classList.add('is-lit'); }, reduce ? 0 : 250 + i * 500); });
     }, { threshold: 1 });
   }
+})();
+
+// "Where should I start?" quiz
+(function () {
+  var root = document.querySelector('[data-quiz]');
+  var dataEl = document.getElementById('quiz-data');
+  if (!root || !dataEl) return;
+  var data = JSON.parse(dataEl.textContent);
+  var qs = root.querySelectorAll('.quiz-q');
+  var bars = root.querySelectorAll('.quiz-progress span');
+  var result = root.querySelector('.quiz-result');
+  var answers = {};
+  function show(n) {
+    qs.forEach(function (q) { q.classList.toggle('is-active', +q.getAttribute('data-q') === n); });
+    bars.forEach(function (b, i) { b.classList.toggle('is-on', i < n); });
+  }
+  function finish() {
+    var all = answers[1] === 'everything';
+    var s = all ? null : data.services[answers[1]], p = data.packages[answers[2]], e = data.everything;
+    root.querySelector('.qr-title').textContent = all ? e.name : s.name;
+    root.querySelector('.qr-text').textContent = (all ? e.text : s.line) + ' ' + data.stage[answers[3]];
+    root.querySelector('.qr-pkg').innerHTML = '';
+    var strong = document.createElement('strong'); strong.textContent = all ? e.pkg + ' ' : 'Best way to start: ' + p.name + '. ';
+    root.querySelector('.qr-pkg').appendChild(strong);
+    root.querySelector('.qr-pkg').appendChild(document.createTextNode(all ? e.pkgText : p.text));
+    root.querySelector('.qr-link').setAttribute('href', all ? data.packagesUrl : s.url);
+    root.querySelector('.qr-link').firstChild.textContent = all ? 'See how the packages work ' : 'Learn about this service ';
+    qs.forEach(function (q) { q.classList.remove('is-active'); });
+    bars.forEach(function (b) { b.classList.add('is-on'); });
+    result.hidden = false;
+    result.focus && result.setAttribute('tabindex', '-1');
+    result.focus();
+  }
+  qs.forEach(function (q) {
+    var n = +q.getAttribute('data-q');
+    q.querySelectorAll('button').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        answers[n] = btn.getAttribute('data-v');
+        if (n < qs.length) { show(n + 1); var next = root.querySelector('[data-q="' + (n + 1) + '"] button'); if (next) next.focus(); }
+        else finish();
+      });
+    });
+  });
+  root.querySelector('.quiz-restart').addEventListener('click', function () {
+    answers = {}; result.hidden = true; show(1); root.querySelector('[data-q="1"] button').focus();
+  });
+  show(1);
+})();
+
+// Sticky mobile "Book a call" bar
+(function () {
+  var bar = document.querySelector('.mobile-cta');
+  if (!bar) return;
+  var band = document.querySelector('.cta-band'), foot = document.querySelector('.site-footer');
+  var hideZone = false;
+  if ('IntersectionObserver' in window) {
+    var seen = new Set();
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) seen.add(e.target); else seen.delete(e.target); });
+      hideZone = seen.size > 0; update();
+    });
+    [band, foot].forEach(function (el) { if (el) io.observe(el); });
+  }
+  function update() {
+    var on = window.scrollY > 520 && !hideZone;
+    bar.classList.toggle('is-on', on);
+    bar.setAttribute('aria-hidden', String(!on));
+    bar.tabIndex = on ? 0 : -1;
+  }
+  window.addEventListener('scroll', update, { passive: true });
+  update();
+})();
+
+// Email list signup
+(function () {
+
+  document.querySelectorAll('[data-signup]').forEach(function (form) {
+    var status = form.querySelector('.signup-status');
+    form.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var email = form.querySelector('[name="email"]');
+      if (!email.value || !email.checkValidity()) { status.textContent = 'Please enter a valid email address.'; email.focus(); return; }
+      if (form.querySelector('[name="company_url_hp"]').value) return;
+      var btn = form.querySelector('button'); btn.disabled = true; btn.textContent = 'Sending…';
+      var endpoint = form.getAttribute('data-endpoint');
+      var done = function (preview) {
+        form.classList.add('is-done');
+        status.innerHTML = '';
+        var t = document.createTextNode(preview ? 'Preview mode: the signup is not connected yet, so nothing was saved. ' : 'You’re in! ');
+        var a = document.createElement('a'); a.href = form.querySelector('.signup-link').getAttribute('href'); a.textContent = 'Open your Business Health Check →';
+        status.appendChild(t); status.appendChild(a);
+        btn.textContent = 'Sent';
+      };
+      if (!endpoint) { done(true); return; }
+      var data = new FormData(form);
+      data.append('form_type', 'newsletter');
+      data.append('source', form.getAttribute('data-source'));
+      data.append('submitted_from', window.location.href);
+      fetch(endpoint, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(data) })
+        .then(function () { done(false); })
+        .catch(function () { status.textContent = 'Something went wrong. Please try again.'; btn.disabled = false; btn.textContent = 'Send me the checklist'; });
+    });
+  });
+})();
+
+// Checklist score (Business + HoneyBook Health Checks)
+(function () {
+  var box = document.querySelector('[data-hc-score]');
+  if (!box) return;
+  var boxes = document.querySelectorAll('.hc-list input');
+  var n = box.querySelector('.hc-count span'), msg = box.querySelector('.hc-msg');
+  function update() {
+    var c = 0; boxes.forEach(function (b) { if (b.checked) c++; });
+    n.textContent = c;
+    msg.textContent = c === 0 ? 'Check off what you already have.' : c < 8 ? 'Plenty of room to save time here.' : c < 15 ? 'Solid foundation. A few gaps to close.' : (box.getAttribute('data-done') || 'Your HoneyBook is in great shape.');
+  }
+  boxes.forEach(function (b) { b.addEventListener('change', update); });
+})();
+
+// Mobile steps carousel dots
+(function () {
+  var track = document.querySelector('.approach-light .steps');
+  var dots = document.querySelectorAll('.steps-dots i');
+  if (!track || !dots.length) return;
+  track.addEventListener('scroll', function () {
+    var steps = track.querySelectorAll('.step'); if (!steps.length) return;
+    var w = steps[0].getBoundingClientRect().width + 14;
+    var i = Math.min(dots.length - 1, Math.round(track.scrollLeft / w));
+    dots.forEach(function (d, k) { d.classList.toggle('is-on', k === i); });
+  }, { passive: true });
 })();

@@ -50,11 +50,74 @@ layout: default
   </div>
 </section>
 
+{%- if s.showcase %}
+<section class="section showcase-sec" aria-labelledby="showcase-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="showcase-title">{{ s.showcase.title }}</h2>
+      <p>{{ s.showcase.intro }}</p>
+    </div>
+    <div class="guide-stage">
+      {%- for it in s.showcase.items %}
+      <figure class="guide guide-{{ forloop.index }}">
+        <div class="guide-sheet"><img src="{{ it.image | relative_url }}" alt="{{ it.name }} brand guide: logo, color palette, fonts and imagery" loading="lazy" width="1000" height="1414"></div>
+        <figcaption><strong>{{ it.name }}</strong><span>{{ it.note }}</span></figcaption>
+      </figure>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+{%- endif %}
+
+{%- if s.process %}
+<section class="section process-sec" aria-labelledby="process-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="process-title">How it <em>works</em></h2>
+      <p>{% if s.process_intro %}{{ s.process_intro }}{% else %}Five steps from first look to steady results. You'll always know where we are and what comes next.{% endif %}</p>
+    </div>
+    <ol class="process" style="--n:{{ s.process.size }}">
+      {%- for st in s.process %}
+      <li class="pstep fade-up" style="transition-delay:{{ forloop.index0 | times: 120 }}ms">
+        <span class="pdot"><span>{{ forloop.index }}</span></span>
+        <span class="plabel">Step {{ forloop.index }}</span>
+        <h3>{{ st.title }}</h3>
+        <p>{{ st.text }}</p>
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+{%- endif %}
+
+{%- if s.why_me %}
+<section class="section on-emerald whyme-band" aria-labelledby="whyme-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="whyme-title">{{ s.why_me.title }}</h2>
+      <p>{{ s.why_me.intro }}</p>
+    </div>
+    <div class="whyme-grid">
+      {%- for w in s.why_me.items %}
+      <div class="whyme-card fade-up">
+        <span class="wm-k">{{ w.label }}</span>
+        <h3>{{ w.title }}</h3>
+        <p>{{ w.text }}</p>
+      </div>
+      {%- endfor %}
+    </div>
+    <div class="whyme-foot">
+      <p><strong>A great fit for:</strong> {{ s.best_for }}</p>
+      <a class="btn btn-rose" href="{{ '/services/' | relative_url }}#packages">Find my starting point</a>
+    </div>
+  </div>
+</section>
+{%- else %}
 <section class="section">
   <div class="wrap two-col">
     <div><h2>Why <em>me</em> for this</h2></div>
     <div>
-      <div class="callout fade-up">
+      <div class="callout callout-green fade-up">
         <h3>Not theory. Practice.</h3>
         <p>{{ s.proof }}</p>
       </div>
@@ -63,6 +126,7 @@ layout: default
     </div>
   </div>
 </section>
+{%- endif %}
 
 <section class="section bg-linen">
   <div class="wrap two-col">

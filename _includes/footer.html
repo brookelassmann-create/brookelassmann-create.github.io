@@ -1,12 +1,14 @@
 <footer class="site-footer on-dark on-emerald">
   <div class="wrap">
+    {% unless page.hide_signup %}{% include signup.html source="footer" %}{% endunless %}
     <div class="footer-grid">
-      <div>
+      <div class="f-brand">
         <a class="wordmark" href="{{ '/' | relative_url }}">Lassmann <span class="amp">&amp; Co</span></a>
         <p class="tag">{{ site.tagline }}</p>
-        <p style="color:var(--on-dark-muted);max-width:38ch;font-size:15px">Business strategy, marketing and smarter technology from {{ site.founder.name }}. Based in {{ site.city }}, working with owners nationwide.</p>
+        <p class="f-loc">{{ site.city }}, {{ site.region }} · Working with owners nationwide</p>
+        {% include social-icons.html %}
       </div>
-      <div>
+      <div class="f-services">
         <h2>Services</h2>
         <ul>
           {%- for s in site.data.services -%}
@@ -14,32 +16,23 @@
           {%- endfor -%}
         </ul>
       </div>
-      <div>
+      <div class="f-studio">
         <h2>Studio</h2>
         <ul>
-          <li><a href="{{ '/about/' | relative_url }}">About Brooke</a></li>
+          <li><a href="{{ '/about/' | relative_url }}">About</a></li>
           <li><a href="{{ '/work/' | relative_url }}">Work</a></li>
           <li><a href="{{ '/insights/' | relative_url }}">Insights</a></li>
           <li><a href="{{ '/faq/' | relative_url }}">FAQ</a></li>
+          <li><a href="{{ '/subscribe/' | relative_url }}">Newsletter</a></li>
           <li><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Say hello</h2>
-        <ul>
           {% if site.email != "" %}<li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>{% endif %}
           {% if site.phone != "" %}<li><a href="tel:{{ site.phone_link }}">{{ site.phone }}</a></li>{% endif %}
-          {% if site.social.instagram != "" %}<li><a href="{{ site.social.instagram }}" rel="me noopener" target="_blank">Instagram</a></li>{% endif %}
-          {% if site.social.linkedin != "" %}<li><a href="{{ site.social.linkedin }}" rel="me noopener" target="_blank">LinkedIn</a></li>{% endif %}
-          {% if site.social.facebook != "" %}<li><a href="{{ site.social.facebook }}" rel="me noopener" target="_blank">Facebook</a></li>{% endif %}
-          <li><a href="{{ '/contact/' | relative_url }}">Start an inquiry</a></li>
-          <li style="color:var(--on-dark-muted)">{{ site.city }}, {{ site.region }} · Remote nationwide</li>
         </ul>
       </div>
     </div>
     <div class="footer-base">
-      <span>© <span data-year>2026</span> {{ site.title }}. All rights reserved.</span>
-      <span>Designed and built in-house, which is sort of the point.</span>
+      <span>© <span data-year>2026</span> {{ site.title }}</span>
+      <span><a href="{{ '/privacy/' | relative_url }}">Privacy</a> · Designed and built in-house</span>
     </div>
   </div>
 </footer>

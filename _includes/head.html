@@ -77,6 +77,7 @@
       "jobTitle": "{{ site.founder.role }}",
       "worksFor": { "@id": "{{ '/#business' | absolute_url }}" },
       "url": "{{ '/about/' | absolute_url }}",
+      "image": "{{ '/assets/img/brooke.jpg' | absolute_url }}",
       "homeLocation": { "@type": "Place", "name": "Houston, TX" },
       "hasCredential": [
         { "@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "Master of Business Administration (MBA)" },
@@ -107,4 +108,11 @@
   ]
 }
 </script>
+{%- endif %}
+{%- if site.google_site_verification != "" %}
+<meta name="google-site-verification" content="{{ site.google_site_verification }}">
+{%- endif %}
+{%- if site.google_analytics_id != "" %}
+<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics_id }}"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','{{ site.google_analytics_id }}');</script>
 {%- endif %}

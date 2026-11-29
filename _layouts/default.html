@@ -12,6 +12,7 @@
 </main>
 {% unless page.hide_cta %}{% include cta.html %}{% endunless %}
 {% include footer.html %}
+{% unless page.url contains '/contact/' or page.url contains '/thank-you/' %}<a class="mobile-cta" href="{{ '/contact/' | relative_url }}" aria-hidden="true" tabindex="-1"><span>Book a free 30-minute fit call</span><span class="mc-arrow">→</span></a>{% endunless %}
 <script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
 </body>
 </html>

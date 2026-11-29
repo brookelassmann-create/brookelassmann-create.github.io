@@ -2,7 +2,22 @@
 <header class="site-header{% if light %} is-light{% endif %}">
   <div class="wrap header-inner">
     <nav class="nav-group" aria-label="Primary">
-      <a href="{{ '/services/' | relative_url }}"{% if page.url contains '/services/' %} aria-current="page"{% endif %}>Services</a>
+      <div class="nav-drop">
+        <a href="{{ '/services/' | relative_url }}" aria-haspopup="true"{% if page.url contains '/services/' %} aria-current="page"{% endif %}>Services <span class="caret" aria-hidden="true">▾</span></a>
+        <div class="drop-panel">
+          <div class="drop-col">
+            <p class="drop-k">The thinking</p>
+            {%- for s in site.data.services %}{% if s.category == 'strategy' %}
+            <a href="{{ '/services/' | append: s.slug | append: '/' | relative_url }}">{{ s.short_name }}</a>{% endif %}{% endfor %}
+          </div>
+          <div class="drop-col">
+            <p class="drop-k">The doing</p>
+            {%- for s in site.data.services %}{% if s.category == 'implementation' %}
+            <a href="{{ '/services/' | append: s.slug | append: '/' | relative_url }}">{{ s.short_name }}</a>{% endif %}{% endfor %}
+          </div>
+          <a class="drop-all" href="{{ '/services/' | relative_url }}">All services &amp; packages <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
       <a href="{{ '/work/' | relative_url }}"{% if page.url contains '/work/' %} aria-current="page"{% endif %}>Work</a>
       <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
     </nav>
@@ -10,17 +25,25 @@
     <nav class="nav-group right" aria-label="Secondary">
       <a href="{{ '/insights/' | relative_url }}"{% if page.url contains '/insights/' %} aria-current="page"{% endif %}>Insights</a>
       <a href="{{ '/faq/' | relative_url }}"{% if page.url == '/faq/' %} aria-current="page"{% endif %}>FAQ</a>
+      <a href="{{ '/subscribe/' | relative_url }}"{% if page.url == '/subscribe/' %} aria-current="page"{% endif %}>Newsletter</a>
       <a class="btn btn-nav" href="{{ '/contact/' | relative_url }}">Let's Get to Work</a>
     </nav>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
   </div>
   <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile">
     <ul>
-      <li><a href="{{ '/services/' | relative_url }}">Services</a></li>
+      <li><a href="{{ '/services/' | relative_url }}">Services</a>
+        <ul class="mobile-sub">
+          {%- for s in site.data.services %}
+          <li><a href="{{ '/services/' | append: s.slug | append: '/' | relative_url }}">{{ s.short_name }}</a></li>
+          {%- endfor %}
+        </ul>
+      </li>
       <li><a href="{{ '/work/' | relative_url }}">Work</a></li>
       <li><a href="{{ '/about/' | relative_url }}">About</a></li>
       <li><a href="{{ '/insights/' | relative_url }}">Insights</a></li>
       <li><a href="{{ '/faq/' | relative_url }}">FAQ</a></li>
+      <li><a href="{{ '/subscribe/' | relative_url }}">Newsletter</a></li>
       <li><a class="btn btn-primary" href="{{ '/contact/' | relative_url }}">Let's Get to Work</a></li>
     </ul>
   </nav>

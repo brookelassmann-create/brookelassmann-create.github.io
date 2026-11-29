@@ -36,3 +36,21 @@ Then write in plain text. `## ` makes a section heading, `**bold**` makes bold, 
 - [ ] Yellow "coming soon" highlights all gone
 - [ ] Google Search Console set up and sitemap submitted (`/sitemap.xml`)
 - [ ] Google Business Profile created for Lassmann & Co
+
+## Google Analytics and Search Console (free)
+
+**Google Analytics 4**
+1. Go to analytics.google.com and sign in with the business Gmail.
+2. Create an account ("Lassmann & Co") and a property, then choose **Web** and enter the site address.
+3. Copy the **Measurement ID** (starts with `G-`) and paste it into `_config.yml` as `google_analytics_id: "G-XXXXXXXXXX"`.
+4. Optional: in GA, mark `thank-you` page views as a key event so every inquiry counts as a conversion.
+
+**Google Search Console**
+1. Go to search.google.com/search-console and add a **URL prefix** property with the site address.
+2. Choose the **HTML tag** method and copy only the code inside `content="..."`.
+3. Paste it into `_config.yml` as `google_site_verification: "..."`, publish, then click **Verify**.
+4. Under **Sitemaps**, submit `sitemap.xml`.
+
+## Email list
+
+Signups from the footer form are saved to a **Subscribers** tab in the same Google Sheet as inquiries (same Apps Script, no extra setup). When you're ready to send newsletters, you can import that list into an email tool. Ask before choosing one, since some charge as your list grows.

@@ -8,9 +8,12 @@ const SHEET_NAME = 'Inquiries';
 const FIELDS = ['name', 'email', 'phone', 'business', 'industry', 'website', 'services',
   'budget', 'timeline', 'additional', 'referral_source', 'submitted_from'];
 
+const SUBSCRIBER_SHEET = 'Subscribers';
+
 function doPost(e) {
   const p = (e && e.parameter) || {};
   if (p.company_url_hp) return ok_(); // spam trap filled in: ignore quietly
+  if (p.form_type === 'newsletter') return saveSubscriber_(p);
   if (!p.name || !p.email) return ok_();
 
   const lock = LockService.getScriptLock();
@@ -31,6 +34,26 @@ function doPost(e) {
     body: 'A new inquiry just came in from your website.\n\n' + lines.join('\n\n') +
       '\n\nReply to this email to respond directly.'
   });
+  return ok_();
+}
+
+// Email list signups go to their own sheet. No email is sent, so your inbox stays quiet.
+function saveSubscriber_(p) {
+  if (!p.email) return ok_();
+  const lock = LockService.getScriptLock();
+  lock.waitLock(10000);
+  try {
+    const ss = SpreadsheetApp.getActiveSpreadsheet();
+    let sheet = ss.getSheetByName(SUBSCRIBER_SHEET);
+    if (!sheet) {
+      sheet = ss.insertSheet(SUBSCRIBER_SHEET);
+      sheet.appendRow(['Signed up', 'first_name', 'email', 'source', 'submitted_from']);
+      sheet.setFrozenRows(1);
+    }
+    sheet.appendRow([new Date(), clean_(p.first_name), clean_(p.email), clean_(p.source), clean_(p.submitted_from)]);
+  } finally {
+    lock.releaseLock();
+  }
   return ok_();
 }
 

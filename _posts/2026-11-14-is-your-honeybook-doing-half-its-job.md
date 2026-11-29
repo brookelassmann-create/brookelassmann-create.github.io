@@ -36,3 +36,5 @@ A consistent, branded experience from inquiry to final invoice is what turns a o
 If your account feels messy, start with three things: a connected inquiry form, an automatic first reply and payment reminders. Those three alone change how your week feels.
 
 If you'd rather have it done properly from the start, that's exactly what [HoneyBook & CRM Optimization]({{ '/services/honeybook-crm/' | relative_url }}) is for.
+
+**Want to see where yours stands?** Run through the free [HoneyBook Health Check]({{ '/honeybook-checklist/' | relative_url }}): 15 things to set up so you book more and chase less.
