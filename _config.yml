@@ -19,9 +19,9 @@ founder:
 
 # ── Contact details ───────────────────────────────────────────
 # Leave a value empty ("") and the site hides it gracefully.
-email: ""            # e.g. "lassmannandco@gmail.com"
-phone: ""            # e.g. "(713) 555-0123"
-phone_link: ""       # digits only for tap-to-call, e.g. "+17135550123"
+email: "brooke.lassmann@gmail.com"   # e.g. "lassmannandco@gmail.com"
+phone: "(361) 739-2709"   # e.g. "(713) 555-0123"
+phone_link: "+13617392709"   # digits only for tap-to-call, e.g. "+17135550123"
 city: "Houston"
 region: "TX"
 country: "US"
