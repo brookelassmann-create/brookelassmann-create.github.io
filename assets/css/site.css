@@ -1566,3 +1566,19 @@ h1, h2, h3 { font-weight: 400; letter-spacing: -0.02em; }
 .work-item h3 { color: var(--maroon); }
 .work-item .go { color: var(--maroon); }
 .work-item:is(a):hover h3 { font-style: italic; }
+
+/* Footer free-download bar: rose card so it stands out from the wine footer */
+.site-footer .signup { background: var(--rose-pop); color: var(--maroon-deep); border: 0; border-radius: 8px; padding: clamp(24px, 3vw, 36px) clamp(22px, 3vw, 40px); margin-bottom: 48px; }
+.site-footer .signup-k { color: var(--maroon); }
+.site-footer h2.signup-t { color: var(--maroon-deep); }
+.site-footer .signup-t em { color: var(--maroon); }
+.site-footer .signup-copy p { color: #5A2A32; }
+.site-footer .signup-form input[type="text"]:not(.hp), .site-footer .signup-form input[type="email"] { background: #fff; border: 1px solid rgba(56,8,20,.15); color: var(--ink); border-radius: 999px; padding-inline: 20px; }
+.site-footer .signup-form input::placeholder { color: #8A7470; }
+.site-footer .signup-form input:focus { outline-color: var(--maroon); }
+.site-footer .signup .btn, .site-footer .signup-form .btn { background: var(--maroon); color: var(--ivory); }
+.site-footer .signup-form .btn:hover { background: var(--maroon-deep); color: var(--ivory); }
+.site-footer .signup-status, .site-footer .signup-status a { color: var(--maroon-deep) !important; }
+.site-footer.on-emerald .signup p.signup-k { color: var(--maroon) !important; }
+.site-footer.on-emerald .signup .signup-copy p:not(.signup-k) { color: #5A2A32 !important; }
+.site-footer.on-emerald .signup .signup-status { color: var(--maroon-deep) !important; }
