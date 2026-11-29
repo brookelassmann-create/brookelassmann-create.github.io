@@ -1311,8 +1311,8 @@ h1 em, h2 em, h3 em, .statement em { color: var(--oxblood); }
    rose as the single accent. Loaded last, so it wins.
    ========================================================== */
 :root {
-  --maroon: #6E1423;
-  --maroon-deep: #5A0E17;
+  --maroon: #4A0D1C;
+  --maroon-deep: #380814;
   --rose-pop: #E8B4B0;
   --card-shadow: 0 1px 2px rgba(46,36,34,.06), 0 8px 24px rgba(46,36,34,.07);
 }
@@ -1320,7 +1320,7 @@ body { background: var(--ivory); }
 h1, h2, h3 { font-weight: 400; letter-spacing: -0.02em; }
 
 /* Menu bar: logo left, a few small uppercase links right, stays on top */
-.site-header { position: sticky; top: 0; background: var(--ivory); border-bottom: 1px solid rgba(110,20,35,.12); }
+.site-header { position: sticky; top: 0; background: var(--ivory); border-bottom: 1px solid rgba(74,13,28,.12); }
 .header-inner { grid-template-columns: auto 1fr; padding-block: 16px; }
 .site-header .wordmark { font-size: 26px; font-weight: 600; color: var(--maroon); }
 .site-header .wordmark .amp { color: var(--maroon); }
@@ -1334,7 +1334,7 @@ h1, h2, h3 { font-weight: 400; letter-spacing: -0.02em; }
 @media (max-width: 1120px) { .header-inner { grid-template-columns: 1fr auto; } }
 @media (max-width: 960px) {
   .nav-group { display: none; }
-  .menu-toggle { display: inline-flex; align-items: center; border-radius: 999px; color: var(--maroon); border-color: rgba(110,20,35,.35); font-weight: 600; }
+  .menu-toggle { display: inline-flex; align-items: center; border-radius: 999px; color: var(--maroon); border-color: rgba(74,13,28,.35); font-weight: 600; }
 }
 @media (min-width: 961px) and (max-width: 1120px) {
   .nav-group { display: flex; }
@@ -1398,7 +1398,7 @@ h1, h2, h3 { font-weight: 400; letter-spacing: -0.02em; }
 .s-facts strong { font-family: var(--serif); font-weight: 400; font-size: 28px; color: var(--maroon); margin-right: 8px; }
 
 /* Closing call to action: centered and quiet */
-.cta-band.cta-light { background: var(--ivory); border-top: 1px solid rgba(110,20,35,.12); }
+.cta-band.cta-light { background: var(--ivory); border-top: 1px solid rgba(74,13,28,.12); }
 .cta-band .inner { grid-template-columns: 1fr; text-align: center; justify-items: center; gap: 20px; }
 .cta-band .eyebrow { display: none; }
 .cta-band h2, .cta-band.cta-light h2 { font-size: clamp(36px, 5vw, 64px); color: var(--maroon); }
@@ -1455,12 +1455,12 @@ h1, h2, h3 { font-weight: 400; letter-spacing: -0.02em; }
 .odo { color: var(--maroon); }
 
 .s-timeline { margin-top: clamp(48px, 6vw, 80px); }
-.s-timeline::before { background: rgba(110,20,35,.25); }
+.s-timeline::before { background: rgba(74,13,28,.25); }
 .s-timeline strong { color: var(--maroon); }
 .s-timeline li > span:not(.ht-dot) { color: var(--muted); }
 .s-timeline .ht-dot { background: var(--maroon); }
 
-.approach-light .steps-line { background: rgba(110,20,35,.18); margin-top: 48px; }
+.approach-light .steps-line { background: rgba(74,13,28,.18); margin-top: 48px; }
 .approach-light .step .n { color: var(--maroon); }
 .approach-light .step h3 { color: var(--maroon); }
 .approach-light .step p { color: var(--muted); }
