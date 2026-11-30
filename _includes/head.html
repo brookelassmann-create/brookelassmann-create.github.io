@@ -10,14 +10,14 @@
 <link rel="canonical" href="{{ canonical }}">
 <meta name="robots" content="{% if page.noindex %}noindex, follow{% else %}index, follow, max-image-preview:large{% endif %}">
 <meta name="author" content="{{ site.founder.name }}">
-<meta name="theme-color" content="#173D2F">
+<meta name="theme-color" content="#4A0D1C">
 
 <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
 <meta property="og:site_name" content="{{ site.title }}">
 <meta property="og:title" content="{{ page_title | strip | escape }}">
 <meta property="og:description" content="{{ page_desc | escape }}">
 <meta property="og:url" content="{{ canonical }}">
-<meta property="og:image" content="{{ '/assets/img/og-image.png' | absolute_url }}">
+<meta property="og:image" content="{{ '/assets/img/og-image.png' | absolute_url }}?v=2">
 <meta property="og:image:alt" content="Lassmann &amp; Co. Your business has potential. Let's put it to work.">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
@@ -42,7 +42,7 @@
       "url": "{{ '/' | absolute_url }}",
       "slogan": "{{ site.tagline }}",
       "description": "{{ site.description }}",
-      "image": "{{ '/assets/img/og-image.png' | absolute_url }}",
+      "image": "{{ '/assets/img/og-image.png' | absolute_url }}?v=2",
       "logo": "{{ '/assets/img/apple-touch-icon.png' | absolute_url }}",
       "founder": { "@id": "{{ '/#brooke' | absolute_url }}" },
       {% if site.email != "" %}"email": "{{ site.email }}",{% endif %}
