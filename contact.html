@@ -1,8 +1,8 @@
 ---
 layout: default
 title: "Contact"
-seo_title: "Contact Lassmann & Co | Book a Free 30-Minute Fit Call"
-description: "Tell me about your business. Start an inquiry or book a free 30-minute fit call with Brooke Lassmann, Houston-based business and marketing consultant working nationwide."
+seo_title: "Contact Lassmann & Co | Request a Free 30-Minute Fit Call"
+description: "Tell me about your business. Start an inquiry for a free 30-minute fit call with Brooke Lassmann, Houston-based business and marketing consultant working nationwide."
 permalink: /contact/
 hide_cta: true
 breadcrumbs:
@@ -79,11 +79,13 @@ breadcrumbs:
     </form>
 
     <aside class="contact-side">
+      {% if site.booking_url != "" %}
       <div class="box">
         <h3>Prefer to pick a time?</h3>
-        <p style="color:var(--muted)">Book a free 30-minute fit call. We'll talk about your business, your goals and whether I'm the right partner.</p>
-        {% if site.booking_url != "" %}<a class="btn btn-primary" href="{{ site.booking_url }}" target="_blank" rel="noopener">Book a fit call</a>{% else %}<p><span class="todo">Booking link coming soon</span></p>{% endif %}
+        <p style="color:var(--muted)">Request a free 30-minute fit call. We'll talk about your business, your goals and whether I'm the right partner.</p>
+        <a class="btn btn-primary" href="{{ site.booking_url }}" target="_blank" rel="noopener">Book a fit call</a>
       </div>
+      {% endif %}
       <div class="box">
         <h3>Direct lines</h3>
         <p style="color:var(--muted)">
