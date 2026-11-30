@@ -26,7 +26,10 @@ function doPost(e) {
   }
 
   const to = NOTIFY_EMAIL || Session.getEffectiveUser().getEmail();
-  const lines = FIELDS.map(f => f.replace(/_/g, ' ').toUpperCase() + ': ' + clean_(p[f]));
+  // Blank fields (like budget and timeline, which the form no longer asks for) are left out of the email.
+  // The sheet keeps every column so your existing rows stay lined up.
+  const lines = FIELDS.filter(f => clean_(p[f]) !== '')
+    .map(f => f.replace(/_/g, ' ').toUpperCase() + ': ' + clean_(p[f]));
   MailApp.sendEmail({
     to: to,
     replyTo: clean_(p.email),
