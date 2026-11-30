@@ -9,8 +9,8 @@ tagline: "Strategy with sleeves rolled up."
 description: "Lassmann & Co is a Houston-based business consultancy led by Brooke Lassmann. Brand strategy, Google Ads, HoneyBook setup, websites and AI automation for small businesses, from plan to done."
 
 # The live address. If the repository is named <username>.github.io,
-# leave baseurl empty. Swap url for a custom domain later.
-url: "https://brookelassmann-create.github.io"
+# leave baseurl empty. Custom domain is set in the CNAME file.
+url: "https://lassmannco.com"
 baseurl: ""
 
 founder:
